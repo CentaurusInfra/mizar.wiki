@@ -11,14 +11,14 @@ $ git clone https://github.com/futurewei-cloud/Mizar.git ~/Mizar
 $ cd ~/Mizar
 ```
 Run the bootstrap script. This step will do the following: 
-examines your kernel version, 
-updates the kernel with the patched version, 
-installs all needed packages for development, 
-and create a docker image _buildbox:v2_ to enable you running functional tests.
+examine your kernel version, 
+update the kernel with the patched version, 
+install all needed packages for development, 
+and create a docker image _buildbox:v2_ to enable you to start running the functional tests.
 ```
 $ ./bootstrap.sh
 ```
-Compile and run tests. The make test step will run both unit and functional test. If this step pass, then you have everything needed to develop, test, and run Mizar on a single box!
+Compile and run tests. The make test step will run both unit and functional test. If this step passes, then you have everything needed to develop, test, and run Mizar on a single box!
 ```
 $ make
 $ make test
@@ -47,7 +47,7 @@ sudo docker build -f ~/Mizar/test/Dockerfile -t buildbox:v2 ~/Mizar/test
 ```
 Run the buildbox container:
 ```
-sudo docker run -it -v ~/Mizar:/Mizar buildbox:v3
+sudo docker run -it -v ~/Mizar:/Mizar buildbox:v2
 ```
 Inside the container, /Mizar will point to the same directory ~/Mizar on your host!
 
