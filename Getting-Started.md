@@ -7,8 +7,9 @@ _Note: This code relies on patched XDP driver that is not in upstream kernel yet
 We currently use _make_ to build the entire data-plane code. We recommend using an ubuntu-based host for development and functionality testing.  To compile, test, and experiment Mizar on an existing host, please follow the following steps:
 Clone the Mizar repository
 ```
-$ git clone https://github.com/futurewei-cloud/Mizar.git ~/Mizar
-$ cd ~/Mizar
+$ git clone https://github.com/futurewei-cloud/mizar.git ~/mizar
+$ cd ~/mizar
+$ git submodule update --init --recursive
 ```
 Run the bootstrap script. This step will do the following: 
 examine your kernel version, 
