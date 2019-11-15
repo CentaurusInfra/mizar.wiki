@@ -12,7 +12,7 @@ They use Mizar as their cloud networking solution, and build various network fun
 
 **Target Users**: organizations that run Kubernetes, Mesos or Docker clusters. 
 
-They run small-size or medium-size container clusters in private data centers, in hosted Cloud VMs or in hosted container services (such as AWS EKS or Azure AKS). The cluster size is usually around hundreds of nodes. They care about easy deployment & configuration, performance, and good support for container networking policies, sidecars, etc. 
+They run small-size or medium-size container clusters in private data centers, in hosted Cloud VMs or in hosted container services (such as AWS EKS or Azure AKS). The cluster size is usually around hundreds of nodes. They care about easy deployment & configuration, performance, and good support for container networking policies, micro-service sidecars, etc. 
 
 **Similar solutions**: Flannel, Calico, Weave, Cilium, and service mesh products like Istio.  
 
