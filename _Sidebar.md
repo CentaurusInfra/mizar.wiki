@@ -1,1 +1,0 @@
-[Contributing](https://github.com/futurewei-cloud/mizar/blob/master/CONTRIBUTING.md)
