@@ -77,7 +77,7 @@ packets to continue being sent directly between hosts.
 
 The following diagram illustrates the __intra-network__ packet flow with the direct-path.
 
-![Direct-path inter-network packet flow](./Documentation/design/figures/direct_path.png)
+![Direct-path inter-network packet flow](https://github.com/futurewei-cloud/mizar/blob/master/Documentation/design/figures/direct_path.png)
 
 ### Transit Router Behavior
 
@@ -98,7 +98,7 @@ still evaluate inter-network ACLs when needed.
 
 The following diagram illustrates the __inter-network__ packet flow with the direct-path.
 
-![Direct-path inter-network packet flow](./Documentation/design/figures/direct_path_inter_network.png)
+![Direct-path inter-network packet flow](https://github.com/futurewei-cloud/mizar/blob/master/Documentation/design/figures/direct_path_inter_network.png)
 
 ## LRU map Invalidation
 
@@ -132,7 +132,7 @@ The following diagram illustrates the packet flow with the direct-path
 in case of an endpoint migration/deletion.
 
 ![Direct-path inter-network packet
-flow](.Documentation/design/figures/direct_path_endpoint_deleted.png)
+flow](https://github.com/futurewei-cloud/mizar/blob/master/Documentation/design/figures/direct_path_endpoint_deleted.png)
 
 ### Case of Endpoint's Host Failure
 
@@ -161,7 +161,7 @@ The following diagram illustrates the packet flow with the direct-path
 in case of an endpoint's host failure.
 
 ![Direct-path inter-network packet
-flow](./Documentation/design/figures/direct_path_host_failure.png)
+flow](https://github.com/futurewei-cloud/mizar/blob/master/Documentation/design/figures/direct_path_host_failure.png)
 
 ### Security Group and Monitoring Consideration
 
