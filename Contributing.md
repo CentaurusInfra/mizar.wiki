@@ -4,7 +4,7 @@ Welcome to Mizar!
 
 ### Code of Conduct
 
-Please make sure to read and observe our [Code of Conduct](/CODE_OF_CONDUCT.md)
+Please make sure to read and observe our [Code of Conduct](https://github.com/futurewei-cloud/mizar/blob/master/CODE_OF_CONDUCT.md)
 
 ### Getting Started
 
