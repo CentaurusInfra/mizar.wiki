@@ -15,7 +15,7 @@ The direct path approach tightens the delay bound (due to multiple
 hops) to its minimum. Additionally, by shifting traffic of most of the
 packets from the transit switch, direct path will have the effect of
 reducing the number of transit switches needed. Since scaling
-decisions will be primarly tken on new packets between new endpoints,
+decisions will be primarly taken on new packets between new endpoints,
 the number of scale-out decisions as well shall be minimized (unlike
 making scale-out decisions based on all packets in a network).
 
