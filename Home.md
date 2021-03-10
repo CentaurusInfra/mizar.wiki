@@ -36,13 +36,13 @@ Mizar consists of back-plane, data-plane. A control-plane also manages and progr
 
 Architecturally the back-plane consists of a collection of **virtual transit devices**. The Geneve Internet-Draft defines a transit device as: " A forwarding element (e.g., router or switch) along the path of the tunnel making up a part of the Underlay Network.  A transit device MAY be capable of understanding the Geneve packet format but does not originate or terminate Geneve packets."
 
-The three primary virtual transit devices of the backplane are transit agent, transit switch, and transit router. 
+The three primary operational devices of Mizar backplane are transit agent, bouncer, and divider. 
 
 * **Transit Agent:** is an endpoint's localhost gateway to the overlay network and provides necessary tunneling and networking services to the endpoint.
 
-* **Transit Switch:** is a virtual tunnel switch that defines a network boundary within a VPC. It’s primarily responsible for forwarding traffic between endpoints of the same network. 
+* **Bouncer:** is an intermediate virtual operator that defines a network boundary within a VPC. It’s primarily responsible for forwarding traffic between endpoints in the same network. 
 
-* **Transit Router:** is another virtual device that routes traffic across the network boundaries (Transit Router — to — Transit Switch), as well as the VPC boundary (Transit Router — to — Transit Router, or to the Internet).
+* **Divider:** is another virtual device that routes traffic across the network boundaries (Bouncer(net1) - Divider — Bouncer(net2)), as well as the VPC boundary (Divider(vpc1) — to — Divider(vpc2), or to the Internet).
 
 The below diagram illustrates the relationships between the transit agent, transit switch, and transit router.
 
@@ -63,8 +63,7 @@ The below diagram illustrates the relationships between the transit agent, trans
 +-----+--+   | +------+-+    || +------+-+
 |+----v--++  | |+-----v-++   || |+-----v-++
 ||+-------++ | ||+-------++  || ||+-------++
-++|Transit | | ++|Transit |  || ++|Transit |
- ++ Switch | |  ++ Switch |  ||  ++ Switch |
+++|Bouncer | | ++|Bouncer |  || ++|Bouncer |
   +--------+ |   +--------+  ||   +--------+
       ^      |        ^      ||        ^
       |      |        |      ||        |
@@ -72,8 +71,8 @@ The below diagram illustrates the relationships between the transit agent, trans
      +v---------------v+      +--------v-+
      | +---------------+-+    | +--------++
      | +-----------------+    | |+--------++
-     | |                 |    | || Transit |
-     +-+ Transit Router  |<---+->| Router  |
+     | |                 |    | ||         |
+     +-+     Divider     |<---+->| Divider |
        |                 |      ++---------+
        +-----------------+
 ```
@@ -88,7 +87,7 @@ Each endpoint is associated with a transit agent. Some particular endpoint types
 
 With this architecture, the control-plane needs only to configure an endpoint's transit agent with the endpoint's network where the transit switches IPs are specified. The control-plane also configures the network's transit switches with the remote IPs of the endpoint (e.g., actual endpoint host) to allow flows to ingress to the endpoint.  This approach minimizes the configuration load required by the control-plane, hence reduces the endpoint (re)provisioning time.
 
-### Transit Switch
+### Bouncer
 
 Each network defines one or more transit switches. The control-plane dynamically tracks the list of transit switches according to the total traffic within the network. The transit switch roles are:
 
@@ -99,7 +98,7 @@ Each network defines one or more transit switches. The control-plane dynamically
 
 The dynamic association of the transit switches to the network allows control-plane algorithms to optimize the overlay network performance metrics continuously (e.g., minimize latency, maximize throughput, or mitigate noisily neighbor effects).
 
-### Transit Router
+### Divider
 
 Each VPC defines one or more transit routers. Transit routers do not hold the remote IP configuration of endpoints and instead routes traffic between networks or VPCs. The transit router primary roles are:
 
