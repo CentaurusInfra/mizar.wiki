@@ -6,6 +6,6 @@
 
 1. Mizar/ Performance Test & eBPF/XDP offloading to NIC card
 
-1. Mizar <--> Arktos improvements
-  * Identify and fix bugs to get Mizar working for Arktos
-  * Network Controller changes to add network policy support in Arktos
+4. Mizar <--> Arktos improvements
+ * Identify and fix bugs to get Mizar working for Arktos
+ * Network Controller changes to add network policy support in Arktos
