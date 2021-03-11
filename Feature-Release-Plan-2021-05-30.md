@@ -15,5 +15,5 @@
 1. **Mizar <--> Arktos improvements**
     - **Owner: Cathy + C2C?**
     - Identify and fix bugs to get Mizar working for Arktos
-      - Pods don't come up and running (Github issue: ???)
+      - Pods don't come up and running (Github issue: [#436](https://github.com/CentaurusInfra/mizar/issues/436))
     - Network Controller changes to add network policy support in Arktos. Design & implement.
