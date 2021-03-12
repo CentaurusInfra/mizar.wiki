@@ -10,6 +10,7 @@
 1. **Mizar Performance Test & eBPF/XDP offloading to NIC card**
     - **Owner: Phu**
     - Compare Mizar perf (non-offloaded) with other CNI solutions, e.g cilium, ovn-k8s
+      - Metrics: Scalability, Latency, (TODO: What else..)
     - Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement
       - Physical machines in Bellevue lab available for use.
     - Compare eBPF/XDP offload perf with DPDK perf (TODO: Check if this is apples-to-apples comparison)
