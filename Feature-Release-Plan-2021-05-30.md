@@ -27,3 +27,17 @@
 # Scrum meeting notes
 
 ## 03/12/2021
+Vinay:
+  - Investigating Google EDT for Bandwidth QoS project
+  - Setup a talk to go over k8s components arktos-up.
+  - Setup a session to understand mizar - how things flow.
+
+Phu:
+  - Working on understanding data-plane and DPDK.
+
+Cathy:
+  - Arktos mizar bugs
+
+Hong:
+  - Design doc for Net policy WIP, ETA 03/15
+
