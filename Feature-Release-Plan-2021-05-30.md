@@ -21,3 +21,9 @@
     - Network Controller changes to add network policy support in Arktos. Design & implement.
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
+
+***
+
+# Scrum meeting notes
+
+## 03/12/2021
