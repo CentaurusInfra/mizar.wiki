@@ -41,3 +41,21 @@ Cathy:
 Hong:
   - Design doc for Net policy WIP, ETA 03/15
 
+
+## 03/17/2021
+Vinay:
+  - Need to upload the arktos-up & kube-up overview and share. [AI]
+  - Design doc for QoS and colocation of high/low pri pods.
+    - Use mutating webhook to add anti-affinity to high-network-priority annotated pods.
+    - Investigating how to use EDT.
+
+Phu:
+  - Loading XDP program in offload mode. CLI option for it.
+
+Cathy:
+  - Working on binary searching akrtos master CL to narrow down where the Mizar CNI integration broke. [AI]
+
+Hong:
+  - Working on adding E2E workflow diagram.
+  - Need pointers with how GENEVE is used today in Mizar.
+
