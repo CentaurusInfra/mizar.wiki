@@ -43,8 +43,8 @@
 ## 03/12/2021
 Vinay:
   - Investigating Google EDT for Bandwidth QoS project
-  - [ ] Setup a talk to go over k8s components arktos-up.
-  - [ ] Setup a session to understand mizar - how things flow.
+  - [x] Setup a talk to go over k8s components arktos-up.
+  - [x] Setup a session to understand mizar - how things flow.
 
 Phu:
   - Working on understanding data-plane and DPDK.
@@ -58,14 +58,14 @@ Hong:
 
 ## 03/17/2021
 Vinay:
-  - [ ] Upload the arktos-up & kube-up overview and share.
+  - [x] Upload the arktos-up & kube-up overview and share.
   - Design doc for QoS and colocation of high/low pri pods.
     - Use mutating webhook to add anti-affinity to high-network-priority annotated pods.
     - Investigating how to use EDT.
-  - [ ] Change sync meetings to Tue / Thu @ 2pm
+  - [ ] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
 
 Phu:
-  - Loading XDP program in offload mode. CLI option for it.
+  - Investigating how to load XDP program into offload NIC. Add CLI option for it.
 
 Cathy:
   - Working on binary searching Akrtos master CL to narrow down where the Mizar CNI integration broke.
