@@ -75,3 +75,26 @@ Hong:
   - Need pointers with how GENEVE is used today in Mizar.
     - [ ] Check if Phu's video, Sherif's KC talk has this info.
 
+
+## 03/19/2021
+Vinay:
+  - [x] Upload the arktos-up & kube-up overview and share.
+  - Design doc for QoS and colocation of high/low priority pods.
+    - Going through workflow of CNI network interface addition in Mizar.
+      - Team uses kind. Check k8s version used
+      - [ ] Try k8s in GCE with Mizar with kind k8s version that is known to work.
+    - Investigating how to use EDT.
+  - [ ] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
+
+Phu:
+  - Out sick today.
+
+Cathy:
+  - The issue exists in July version of arktos as well.
+  - [ ] Create issue with all details of CLs we tried and loop me an XiaoNing.
+
+Hong:
+  - [ ] Hong to schedule design review meeting for Monday.
+  - Need pointers with how GENEVE is used today in Mizar.
+    - [ ] Find and send a video on overlay networks.
+    - [ ] Check if Phu's video, Sherif's KC talk has this info.
