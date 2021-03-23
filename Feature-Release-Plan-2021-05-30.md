@@ -84,7 +84,7 @@ Vinay:
       - Team uses kind. Check k8s version used
       - [ ] Try k8s in GCE with Mizar with kind k8s version that is known to work.
     - Investigating how to use EDT.
-  - [ ] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
+  - [x] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
 
 Phu:
   - Out sick today.
@@ -98,3 +98,22 @@ Hong:
   - Need pointers with how GENEVE is used today in Mizar.
     - [ ] Find and send a video on overlay networks.
     - [ ] Check if Phu's video, Sherif's KC talk has this info.
+
+## 03/23/2021
+Vinay:
+  - Design doc for QoS and colocation of high/low priority pods.
+    - Going through workflow of CNI network interface addition in Mizar.
+      - Team uses kind. Check k8s version used
+    - Investigating how to use EDT.
+      - Trying Cilium EDT code.
+Phu:
+  - CLI update to install XDP program in kernel vs offload
+  - NICs will be here tomorrow maybe.
+
+Cathy:
+  - Hongwei fixed containerd version, it works now.
+  - Network controller changes to add network policy to arktos.
+    - Working on design doc, need to identify changes in Arktos work with network policy in Mizar.
+
+Hong:
+  - Update design doc with details of E2E flow.
