@@ -106,6 +106,7 @@ Vinay:
       - Team uses kind. Check k8s version used
     - Investigating how to use EDT.
       - Trying Cilium EDT code.
+
 Phu:
   - CLI update to install XDP program in kernel vs offload
   - NICs will be here tomorrow maybe.
