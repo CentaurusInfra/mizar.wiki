@@ -91,12 +91,12 @@ Phu:
 
 Cathy:
   - The issue exists in July version of arktos as well.
-  - [ ] Create issue with all details of CLs we tried and loop me an XiaoNing.
+  - [x] Create issue with all details of CLs we tried and loop me an XiaoNing.
 
 Hong:
-  - [ ] Hong to schedule design review meeting for Monday.
+  - [x] Hong to schedule design review meeting for Monday.
   - Need pointers with how GENEVE is used today in Mizar.
-    - [ ] Find and send a video on overlay networks.
+    - [x] Find and send a video on overlay networks.
     - [ ] Check if Phu's video, Sherif's KC talk has this info.
 
 ## 03/23/2021
@@ -118,3 +118,24 @@ Cathy:
 
 Hong:
   - Update design doc with details of E2E flow.
+
+
+## 03/25/2021
+Vinay:
+  - Design doc for QoS in progress.
+    - Trying out XDP tutorial.
+    - Trying out tc prototype to limit bandwidth.
+
+Phu:
+  - CLI update done. PR out.
+  - NICs received, dropped it off to office.
+  - Start looking into how to do perf-test.
+  - [ ] Vinay to look into what switch to buy. Prefer to keep it local. Check with David on our own switch install.
+
+Cathy:
+  - Arktos keeps sending pod create requests without reason - investigating.
+  - [x] Send Cathy arktos PR submit pre-checks.
+
+Hong:
+  - Update design doc with details of E2E flow.
+  - [x] Setup follow-up design doc review
