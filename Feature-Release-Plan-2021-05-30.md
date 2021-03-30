@@ -139,3 +139,25 @@ Cathy:
 Hong:
   - Update design doc with details of E2E flow.
   - [x] Setup follow-up design doc review
+
+## 03/30/2021
+Vinay:
+  - Design doc for QoS in progress.
+    - Investigating how to leverage linux TC after encapsulating outgoing packet at veth Rx.
+    - Working with David to get the cabling needed to hookup Netronome NICs.
+
+Phu:
+  - Investigating DPDK setup for comparison with XDP.
+  - Proposed test-setup:
+    - 1 master, 2 workers [physical servers with 1 netronome NIC each] = total of 3 baremetal servers
+    - Identify upstream version of k8s to use for cluster.
+    - Mizar vs ovn vs Cilium vs DPDK
+
+Cathy:
+  - Arktos keeps sending pod create requests without reason - still investigating.
+  - Arktos PR - hit CI issues. No progress yet. Not urgent, postponed until later.
+  - Working on design doc for Network policy in Arktos. Review ETA tomorrow afternoon. #1 priority.
+
+Hong:
+  - Update design doc with details of E2E flow.
+    - Struct change details identified.
