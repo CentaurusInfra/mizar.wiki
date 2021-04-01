@@ -161,3 +161,17 @@ Cathy:
 Hong:
   - Update design doc with details of E2E flow.
     - Struct change details identified.
+
+## 04/01/2021
+Vinay:
+  - Going to office tomorrow to install NICs
+
+Phu:
+  - Investigating DPDK setup for comparison with XDP.
+  - Working on perf test setup and plan.
+
+Cathy:
+  - Network Policy Design Doc in review, looks promising.
+
+Hong:
+  - Out today.
