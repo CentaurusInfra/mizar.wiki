@@ -196,4 +196,4 @@ Cathy:
   - Review Amit's change to simplify single-node arktos deployment for mizar.
 
 Hong:
-  - 
+  - Good progress implementing label plumbing to XDP. PR needs review. Vinay to review PR. 
