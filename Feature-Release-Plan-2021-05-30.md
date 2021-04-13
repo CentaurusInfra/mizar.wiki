@@ -62,7 +62,7 @@ Vinay:
   - Design doc for QoS and colocation of high/low pri pods.
     - Use mutating webhook to add anti-affinity to high-network-priority annotated pods.
     - Investigating how to use EDT.
-  - [ ] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
+  - [x] Change sync meetings to Tue & Thu @ 2pm instead of M-W-F
 
 Phu:
   - Investigating how to load XDP program into offload NIC. Add CLI option for it.
@@ -130,7 +130,7 @@ Phu:
   - CLI update done. PR out.
   - NICs received, dropped it off to office.
   - Start looking into how to do perf-test.
-  - [ ] Vinay to look into what switch to buy. Prefer to keep it local. Check with David on our own switch install.
+  - [x] Vinay to look into what switch to buy. Prefer to keep it local. Check with David on our own switch install.
 
 Cathy:
   - Arktos keeps sending pod create requests without reason - investigating.
@@ -179,6 +179,7 @@ Hong:
 ## 04/13/2021
 Vinay:
   - Switch config for Phu - working now.
+  - Attending NSDI talks.
   - Single-node deployment debugging - Pods stuck in container creating.
   - VMware fusion deployment (1 master 2 worker cluster Ubuntu 20.04 latest kernel) of Hongwei mizar yaml .. hit several issues. 
   - Arktos AWS deployment with Mizar support. (kube-up).. arktos aws-kube-up has regressed.
@@ -192,8 +193,9 @@ Phu:
 
 Cathy:
   - Prototyping the network policy changes.
-     - Blocked on GRPC error. Hong Chang will help.
+     - [ ] Blocked on GRPC error. Hong Chang will help.
   - Review Amit's change to simplify single-node arktos deployment for mizar.
 
 Hong:
-  - Good progress implementing label plumbing to XDP. PR needs review. Vinay to review PR. 
+  - Good progress implementing label plumbing to XDP. PR needs review.
+     - [ ] Vinay to review PR. 
