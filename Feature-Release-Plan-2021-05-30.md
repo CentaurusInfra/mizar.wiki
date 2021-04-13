@@ -175,3 +175,25 @@ Cathy:
 
 Hong:
   - Out today.
+
+## 04/13/2021
+Vinay:
+  - Switch config for Phu - working now.
+  - Single-node deployment debugging - Pods stuck in container creating.
+  - VMware fusion deployment (1 master 2 worker cluster Ubuntu 20.04 latest kernel) of Hongwei mizar yaml .. hit several issues. 
+  - Arktos AWS deployment with Mizar support. (kube-up).. arktos aws-kube-up has regressed.
+  - Upstream k8s v1.19.2 + Ubuntu 20.10.
+
+Phu:
+  - kubeadm setup worked -- v1.21 + Ubuntu 18.04 + updated kernel.
+  - Mizar deploy.mizar.components.yaml - did not work. Working on a fix.. 
+  - Also hitting interface not found in mizarcni.log
+  - Loading XDP in offload mode hitting issues..
+
+Cathy:
+  - Prototyping the network policy changes.
+     - Blocked on GRPC error. Hong Chang will help.
+  - Review Amit's change to simplify single-node arktos deployment for mizar.
+
+Hong:
+  - 
