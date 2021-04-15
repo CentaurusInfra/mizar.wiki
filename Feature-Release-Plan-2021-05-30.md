@@ -193,9 +193,29 @@ Phu:
 
 Cathy:
   - Prototyping the network policy changes.
-     - [ ] Blocked on GRPC error. Hong Chang will help.
+     - [x] Blocked on GRPC error. Hong Chang will help.
   - Review Amit's change to simplify single-node arktos deployment for mizar.
 
 Hong:
   - Good progress implementing label plumbing to XDP. PR needs review.
      - [ ] Vinay to review PR. 
+
+
+## 04/15/2021
+Vinay:
+  - Sent PR to fix docker image in kind-setup - fixes the issue USTC folks hit.
+  - Submitted PR (in my k8s fork) to deploy k8s with Mizar in AWS (Flannel works, mizar single-yaml currently does not)
+  - Investigating single-YAML in AWS & arktos-up. Phu also hit this issue.
+    - arktos-up seems currently broken.
+  - Reviewed Hong's PR, have some questions.
+
+Phu:
+  - Out sick today.
+
+Cathy:
+  - GRPC issue resolved. Progress is being made.
+  - Reviewed Amit's changes, will provide more comments to update user-guide.
+
+Hong:
+  - Good progress implementing label plumbing to XDP. PR is in review.
+    - Discussed the idea of creating a new generic struct to hold Geneve options data rather than using endpoint struct.
