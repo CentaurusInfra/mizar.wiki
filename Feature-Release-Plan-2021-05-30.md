@@ -1,38 +1,45 @@
 # Goals
 
 1. **Label based network policies – Security Groups for IaaS network**
-    - **Owner:** Hong Chang
+    - **Owner: Hong Chang**
     - **Summary:** Insert a label (uint/uint64) into packet's GENEVE header options / encap IP options to speed-up ingress policy enforcement
       - Status:
         - Requirement clear, 5/30 scope identified.
-        - Design doc in-progress - ETA 04/02
+        - Design doc complete and reviewed - See [Label-based Network Policies](https://docs.google.com/document/d/1YlD1nxOPGqepNX8ipxYuu4TPKANnVSm1ASaEpNPCbUI/edit#heading=h.ybvjl4ny33gh).
+        - Prototype in progress.
 1. **Bandwidth QoS monitor & control (for container networking)**
     - **Owner: Vinay**
     - **Summary:** Collocate high priority containers with low priority container, but guarantee network bandwidth for high priority containers
       - Status:
         - Requirement clear, 5/30 scope OK.
-        - Design doc in-progress - ETA 04/02
+        - Design doc complete, shared for review. - See [Bandwidth QoS for Kubernetes Pods](https://docs.google.com/document/d/1zpmKGAYlm5V6M1yfNU0ES_Af1t8YM69oUJrow2sJtu0/edit#heading=h.o8wknoxrt1ji)
+        - Prototype not yet started - **this could become a risk for 5/30**.
     - **Summary:** Overall Mizar network monitoring and QoS
       - Clarify requirements, 5/30 scope TBD.
 1. **Mizar Performance Test & eBPF/XDP offloading to NIC card**
-    - **Owner:** Phu
+    - **Owner: Phu**
     - **Summary:** Compare Mizar perf (non-offloaded) with peer CNI solutions, e.g cilium, ovn-k8s
       - Metrics: Scalability, Latency, (TODO: What else..)
       - Status:
         - 5/30 scope OK.
-        - Identifying test-setup, investigating if debug mode, driver hook was used for initial perf results.
+        - Identifying test-s, investigating if debug mode, driver hook was used for initial perf results.
     - **Summary:** Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement. Compare with DPDK.
       - Status:
         - **5/30 likely risk - external dependency, large task**
-        - Two NICs ordered. Physical machines in Bellevue lab available for use.
-1. **Mizar <--> Arktos improvements**
-    - **Owner:** Cathy + C2C
+        - NICs arrived, installed and switch configured.
+        - Working on offloading Mizar eBPF to NIC. Not functioning yet, investigating.
+1. **Network Policy Support for Arktos**
+    - **Owner: Cathy**
     - **Summary:** Identify and fix bugs to get Mizar working for Arktos
       - Pods don't come up and running (Github issue: [#436](https://github.com/CentaurusInfra/mizar/issues/436))
       - Status:
         - 5/30 scope OK. Binary searching arktos to narrow down and identify change that caused regression.
     - **Summary:** Network Controller changes to add network policy support in Arktos. Design & implement.
-      - Status: TBD
+      - Status:
+        - Design doc complete and reviewed. See [Mizar Network Policies Support in Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/design/dp_network_policy_arktos_mizar_int.md)
+1. **Mizar <--> Arktos improvements**
+    - **Owner: Community effort (C2C + our team)**
+
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
 
