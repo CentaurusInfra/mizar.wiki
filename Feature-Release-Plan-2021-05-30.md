@@ -13,6 +13,8 @@
       - Status:
         - Requirement clear, 5/30 scope OK.
         - Design doc complete, shared for review. - See [Bandwidth QoS for Kubernetes Pods](https://docs.google.com/document/d/1zpmKGAYlm5V6M1yfNU0ES_Af1t8YM69oUJrow2sJtu0/edit#heading=h.o8wknoxrt1ji)
+        - Implemented deployment of [K8s cluster in AWS with Mizar as CNI](https://github.com/vinaykul/kubernetes/commits/aws-perf-tests-v1.19.2)
+          - **Single yaml Mizar deployment does not work. Investigating..**
         - Prototype not yet started - **this could become a risk for 5/30**.
     - **Summary:** Overall Mizar network monitoring and QoS
       - Clarify requirements, 5/30 scope TBD.
@@ -42,11 +44,12 @@
     - **Owner: Community effort (C2C + our team)**
     - **Summary:** Identify bugs and improvements to get Mizar working for Arktos
       - Working on simplifying [single-node Mizar setup for Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/guide/arktos_mizar_installation_single.md).
-      - Single yaml Mizar deployment does not work. Investigating..
       - Status:
         - Not 5/30 scoped, on-going effort.
         - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
  eetings and on slack.
+          - [Investigate if Mizar single yaml really needs privileged containers](https://github.com/CentaurusInfra/mizar/issues/467)
+          - [Support CNIPLUGIN=mizar in arktos-up.sh](https://github.com/CentaurusInfra/arktos/issues/1079)
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
 
