@@ -22,7 +22,8 @@
       - Metrics: Scalability, Latency, (TODO: What else..)
       - Status:
         - 5/30 scope OK.
-        - Identifying test-s, investigating if debug mode, driver hook was used for initial perf results.
+        - Test setup identified.
+        - Working with USTC team to identify and share tasks so they can contribute to this effort.
     - **Summary:** Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement. Compare with DPDK.
       - Status:
         - **5/30 likely risk - external dependency, large task**
@@ -30,16 +31,19 @@
         - Working on offloading Mizar eBPF to NIC. Not functioning yet, investigating.
 1. **Network Policy Support for Arktos**
     - **Owner: Cathy**
-    - **Summary:** Identify and fix bugs to get Mizar working for Arktos
-      - Pods don't come up and running (Github issue: [#436](https://github.com/CentaurusInfra/mizar/issues/436))
-      - Status:
-        - 5/30 scope OK. Binary searching arktos to narrow down and identify change that caused regression.
     - **Summary:** Network Controller changes to add network policy support in Arktos. Design & implement.
       - Status:
         - Design doc complete and reviewed. See [Mizar Network Policies Support in Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/design/dp_network_policy_arktos_mizar_int.md)
+        - Prototyping in progress.
 1. **Mizar <--> Arktos improvements**
     - **Owner: Community effort (C2C + our team)**
-
+    - **Summary:** Identify bugs and improvements to get Mizar working for Arktos
+      - Working on simplifying [single-node Mizar setup for Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/guide/arktos_mizar_installation_single.md).
+      - Single yaml Mizar deployment does not work. Investigating..
+      - Status:
+        - Not 5/30 scoped, on-going effort.
+        - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
+ eetings.
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
 
