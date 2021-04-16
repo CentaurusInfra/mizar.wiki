@@ -23,12 +23,15 @@
       - Status:
         - 5/30 scope OK.
         - Test setup identified.
-        - Working with USTC team to identify and share tasks so they can contribute to this effort.
+        - Driving collaboration with USTC team, engaging with them during weekly meetings and on slack.
+          - Potential contributions:
+            - Move egress traffic handling from veth-pair host Rx to host NIC to reduce XDP memory footprint of Mizar - USTC started working on it
+            - Add/enrich statistics gathering to Mizar - USTC team starting to work on this.
     - **Summary:** Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement. Compare with DPDK.
       - Status:
         - **5/30 likely risk - external dependency, large task**
         - NICs arrived, installed and switch configured.
-        - Working on offloading Mizar eBPF to NIC. Not functioning yet, investigating.
+        - Working on offloading Mizar eBPF to NIC.
 1. **Network Policy Support for Arktos**
     - **Owner: Cathy**
     - **Summary:** Network Controller changes to add network policy support in Arktos. Design & implement.
@@ -43,7 +46,7 @@
       - Status:
         - Not 5/30 scoped, on-going effort.
         - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
- eetings.
+ eetings and on slack.
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
 
