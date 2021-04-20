@@ -236,3 +236,21 @@ Cathy:
 Hong:
   - Good progress implementing label plumbing to XDP. PR is in review.
     - Discussed the idea of creating a new generic struct to hold Geneve options data rather than using endpoint struct.
+
+## 04/20/2021
+Vinay:
+  - Working on fixing the single-yaml deployment. Pod-to-pod pings don't work.
+    - Mizar currently broken - regression. Need CI tests. Looking for commit that caused regression.
+  - Next: pick back up on Bandwidth QoS project.
+
+Phu:
+  - Found issue with droplets not coming up in single Yaml. Sending PR today / tomorrow.
+    - This is blocking Phu as well.
+  - Will be mentoring Wei with kind-setup CI test task next week.
+
+Cathy:
+  - Two PRs out for review.
+  - Working on converting arktos n/w policy to mizar for py.
+
+Hong:
+  - Investigating creating a separate BPF map to store packet options info.
