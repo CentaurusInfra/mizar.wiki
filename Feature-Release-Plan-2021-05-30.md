@@ -254,3 +254,23 @@ Cathy:
 
 Hong:
   - Investigating creating a separate BPF map to store packet options info.
+
+
+## 04/22/2021
+Vinay:
+  - PR to cleanup kind-setup merged.
+  - Plan to start working on QoS project soon.
+
+Phu:
+  - Found issue with droplets not coming up in single Yaml.
+  - Fixed issue with droplet not being main interface.
+  - Looking into CNI issue.
+  - Will be mentoring Wei with kind-setup CI test task next week.
+
+Cathy:
+  - PR are merged.
+  - Working on converting arktos n/w policy to mizar for py.
+
+Hong:
+  - Investigating creating a separate BPF map to store packet options.
+    - Need help with creating a new BPF map
