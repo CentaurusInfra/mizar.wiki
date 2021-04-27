@@ -274,3 +274,21 @@ Cathy:
 Hong:
   - Investigating creating a separate BPF map to store packet options.
     - Need help with creating a new BPF map
+
+## 04/27/2021
+Vinay:
+  - Started working on QoS project.
+    - Blocked on trying to find the underlying sk_buff for in XDP code (xdp_md / xdp_buff)
+  - Project proposal for summer of code.
+
+Phu:
+  - Netronome does not support XDP_REDIRECT. This is a blocker for us.
+  - Found issue with droplets not coming up in single Yaml.
+  - Working on pods not being created. CNI ADD call is not handled correctly.
+  - Will be mentoring Wei with kind-setup CI test task next week.
+
+Cathy:
+  - Out sick - getting COVID vaccine, maybe out tomorrow as well.
+
+Hong:
+  - Reviewed PR.
