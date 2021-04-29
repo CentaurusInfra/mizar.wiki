@@ -292,3 +292,22 @@ Cathy:
 
 Hong:
   - Reviewed PR. Fixing issues, adding unit tests.
+
+## 04/29/2021
+Vinay:
+  - Started working on QoS project.
+    - sk_buff is not created at the point where we intercept egress packet. Cannot use EDT mechanism as is done by Cilium or goog (at TC hook)
+    - Need a different approach - investigating.
+  - Project proposal for summer of code written up and reviewed.
+ 
+Phu:
+  - Netronome does not support XDP_REDIRECT. This is a blocker for us.
+  - Found issue with droplets not coming up in single Yaml.
+  - Continuing to investigate CNI ADD call is not handled correctly.
+
+Cathy:
+  - Working on JSON conversion from mizar <--> arktos.
+
+Hong:
+  - Updated PR needs review.
+  - [ ] Vinay will try and review it today.
