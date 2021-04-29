@@ -18,22 +18,14 @@
         - Prototype not yet started - **this could become a risk for 5/30**.
     - **Summary:** Overall Mizar network monitoring and QoS
       - Clarify requirements, 5/30 scope TBD.
-1. **Mizar Performance Test & eBPF/XDP offloading to NIC card**
+1. **Mizar Stability and Robustness**
     - **Owner: Phu**
-    - **Summary:** Compare Mizar perf (non-offloaded) with peer CNI solutions, e.g cilium, ovn-k8s
-      - Metrics: Scalability, Latency, (TODO: What else..)
-      - Status:
-        - 5/30 scope OK.
-        - Test setup identified.
-        - Driving collaboration with USTC team, engaging with them during weekly meetings and on slack.
-          - Potential contributions:
-            - Move egress traffic handling from veth-pair host Rx to host NIC to reduce XDP memory footprint of Mizar - USTC started working on it
-            - Add/enrich statistics gathering to Mizar - USTC team starting to work on this.
-    - **Summary:** Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement. Compare with DPDK.
-      - Status:
-        - **5/30 likely risk - external dependency, large task**
-        - NICs arrived, installed and switch configured.
-        - Working on offloading Mizar eBPF to NIC.
+    - **Summary:** Improvements to Mizar so that it works in a stable, robust manner for Arktos and upstream K8s.
+      - Investigate and fix issues to get Mizar single yaml deployment to work.
+      - Investigate and fix the broken Mizar CNI.
+      - Fix reliability issues causing 'kind-setup.sh' & 'kind-setup.sh dev'
+      - Investigate and fix issues causing coredns and lpp pods to not come up and run successfully.
+
 1. **Network Policy Support for Arktos**
     - **Owner: Cathy**
     - **Summary:** Network Controller changes to add network policy support in Arktos. Design & implement.
@@ -50,6 +42,24 @@
  eetings and on slack.
           - [Investigate if Mizar single yaml really needs privileged containers](https://github.com/CentaurusInfra/mizar/issues/467)
           - [Support CNIPLUGIN=mizar in arktos-up.sh](https://github.com/CentaurusInfra/arktos/issues/1079)
+---
+1. **Mizar Performance Test & eBPF/XDP offloading to NIC card - DE-PRIORITIZED FOR 5/30 DUE TO BLOCKING ISSUES**
+    - **Owner: Phu**
+    - **Summary:** Compare Mizar perf (non-offloaded) with peer CNI solutions, e.g cilium, ovn-k8s
+      - Metrics: Scalability, Latency, (TODO: What else..)
+      - Status:
+        - 5/30 scope OK.
+        - Test setup identified.
+        - Driving collaboration with USTC team, engaging with them during weekly meetings and on slack.
+          - Potential contributions:
+            - Move egress traffic handling from veth-pair host Rx to host NIC to reduce XDP memory footprint of Mizar - USTC started working on it
+            - Add/enrich statistics gathering to Mizar - USTC team starting to work on this.
+    - **Summary:** Evaluate Netronome NIC support for Mizar eBPF/XDP offload. If feasible, design & implement. Compare with DPDK.
+      - Status:
+        - **5/30 likely risk - external dependency, large task**
+        - NICs arrived, installed and switch configured.
+        - Working on offloading Mizar eBPF to NIC.
+
 1. **Stretch goal: Make Mizar work for scaleout architecture**
     - **Owner: TBD**
 
