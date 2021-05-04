@@ -321,3 +321,24 @@ Cathy:
 Hong:
   - Updated PR needs review.
   - [ ] Vinay will try and review it today.
+
+## 05/04/2021
+Vinay:
+  - Continuing work on QoS project. Going SLOW...
+ 
+Phu:
+  - Node not ready issue fixed.
+  - Investigating another issue in pod create - CNI issue.
+
+Cathy:
+  - Working on JSON conversion from mizar <--> arktos.
+    - Ingress rules fixed. Working on egress & podSelector rules.
+    - PR by EOW.
+
+Hong:
+  - Updated PR for plumbing labels for egress processing.
+  - Working on XDP code to build Geneve frame with label options.
+  - [ ] Vinay will try and review it today.
+
+Wei:
+  - Ramping up.
