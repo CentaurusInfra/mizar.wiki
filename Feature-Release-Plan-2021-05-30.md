@@ -342,3 +342,24 @@ Hong:
 
 Wei:
   - Ramping up.
+
+## 05/06/2021
+Vinay:
+  - Continuing work on QoS project.
+
+Phu:
+  - Out today
+
+Cathy:
+  - PR by EoW.
+    - Code for Arktos side is getting done.
+    - Minor changes needed for Mizar side.
+
+Hong:
+  - PR for plumbing labels for egress processing done and submitted.
+  - XDP code to build Geneve frame with label options is working.
+  - [ ] Vinay will review XDP PR.
+  - Working on extracting labels from ingress packet and applying ingress policy processing.
+
+Wei:
+  - Ramping up.
