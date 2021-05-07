@@ -6,18 +6,20 @@
       - Status:
         - Requirement clear, 5/30 scope identified.
         - Design doc complete and reviewed - See [Label-based Network Policies](https://docs.google.com/document/d/1YlD1nxOPGqepNX8ipxYuu4TPKANnVSm1ASaEpNPCbUI/edit#heading=h.ybvjl4ny33gh).
-        - Prototype in progress.
+        - Coding in progress, on-track.
 1. **Bandwidth QoS monitor & control (for container networking)**
     - **Owner: Vinay**
-    - **Summary:** Collocate high priority containers with low priority container, but guarantee network bandwidth for high priority containers
+    - **Summary:** Guarantee network bandwidth for high priority containers
       - Status:
         - Requirement clear, 5/30 scope OK.
         - Design doc complete, shared for review. - See [Bandwidth QoS for Kubernetes Pods](https://docs.google.com/document/d/1zpmKGAYlm5V6M1yfNU0ES_Af1t8YM69oUJrow2sJtu0/edit#heading=h.o8wknoxrt1ji)
         - Implemented deployment of [K8s cluster in AWS with Mizar as CNI](https://github.com/vinaykul/kubernetes/commits/aws-perf-tests-v1.19.2)
           - **Single yaml Mizar deployment does not work. Investigating..**
-        - Prototype not yet started - **this could become a risk for 5/30**.
-    - **Summary:** Overall Mizar network monitoring and QoS
-      - Clarify requirements, 5/30 scope TBD.
+        - Prototyping is in progress
+          - **This is a risk for 5/30**
+          - Planning to scope down deliverable somewhat.
+    - **Summary:** Adjust low-priority pod bandwidth dynamically based on high-priority usage.
+      - Post 5/30.
 1. **Mizar Stability and Robustness**
     - **Owner: Phu**
     - **Summary:** Improvements to Mizar so that it works in a stable, robust manner for Arktos and upstream K8s.
