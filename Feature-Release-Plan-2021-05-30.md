@@ -365,3 +365,26 @@ Hong:
 
 Wei:
   - Ramping up.
+
+## 05/11/2021
+Vinay:
+  - Continuing work on QoS project. Added code to XDP_PASS for low-priority pods and apply EDT.
+    - Facing various issues, investigating.
+  - Working on SoW metrics for C2C
+
+Phu:
+  - Mentoring & ramping up Wei.
+  - Fixing the yaml.  Targeting a PR by tomorrow.
+
+Cathy:
+  - PR in review. Fixing feedback.
+  - Troubleshooting Mizar gRPC issue.
+
+Hong:
+  - PR for plumbing labels for egress processing done and submitted.
+  - XDP code to build Geneve frame with label options is working.
+  - [x] Vinay will review XDP PR. Review is done. Will merge today.
+  - Working on extracting labels from ingress packet and applying ingress policy processing.
+
+Wei:
+  - Ramping up, no blocking issues.
