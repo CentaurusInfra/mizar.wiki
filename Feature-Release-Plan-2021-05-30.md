@@ -43,7 +43,6 @@
         - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
  eetings and on slack.
           - [Investigate if Mizar single yaml really needs privileged containers](https://github.com/CentaurusInfra/mizar/issues/467)
-          - [Support CNIPLUGIN=mizar in arktos-up.sh](https://github.com/CentaurusInfra/arktos/issues/1079)
 ---
 1. **Mizar Performance Test & eBPF/XDP offloading to NIC card - DE-PRIORITIZED FOR 5/30 DUE TO BLOCKING ISSUES**
     - **Owner: Phu**
