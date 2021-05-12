@@ -19,8 +19,9 @@ The following criteria defines the parameters that measure health of a single Ku
     - Mizar daemonset has been deployed, and mizar-daemon pods have been created on each node, have IP address, and are in **Running** state without restarts. 
     - Mizar operator deployment has been deployed, mizar-operator pod has been created, has IP accress, and is in **Running** state without restarts.
 
-1. Pod connectivity has been verified by deploying netpod.yaml and ensuring that netpod1, netpod2, and netpod3 can ping each other.
+1. Pod connectivity has been verified by successfully deploying netpod.yaml and ensuring that netpod1, netpod2, and netpod3 can ping each other.
 
-
-
-
+1. Service connectivity has been verified after deploying netpod.yaml and ensuring the following:
+    - curl <service ip>:7000 can load-balance HTTP to all three pods - netpod1, netpod2, netpod3
+    - nc <service ip> 9001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
+    - nc -u <service ip> 5001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
