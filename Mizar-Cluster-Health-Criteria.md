@@ -26,6 +26,8 @@ The following criteria defines the parameters that measure health of a single Ku
     - nc <service ip> 9001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
     - nc -u <service ip> 5001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
 
+1. Passes the Network Policy health criteria (TODO: Cathy to update details)
+
 ---
 netpod.yaml
 ```
