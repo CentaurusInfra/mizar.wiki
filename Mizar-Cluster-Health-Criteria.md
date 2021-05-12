@@ -19,9 +19,115 @@ The following criteria defines the parameters that measure health of a single Ku
     - Mizar daemonset has been deployed, and mizar-daemon pods have been created on each node, have IP address, and are in **Running** state without restarts. 
     - Mizar operator deployment has been deployed, mizar-operator pod has been created, has IP accress, and is in **Running** state without restarts.
 
-1. Pod connectivity has been verified by successfully deploying netpod.yaml and ensuring that netpod1, netpod2, and netpod3 can ping each other.
+1. Pod connectivity has been verified by successfully deploying netpod.yaml (below) and ensuring that netpod1, netpod2, and netpod3 can ping each other.
 
 1. Service connectivity has been verified after deploying netpod.yaml and ensuring the following:
     - curl <service ip>:7000 can load-balance HTTP to all three pods - netpod1, netpod2, netpod3
     - nc <service ip> 9001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
     - nc -u <service ip> 5001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
+
+---
+netpod.yaml
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: netpod1
+  labels:
+    app: netpod
+    podkey: netpodkey1
+spec:
+  restartPolicy: OnFailure
+  terminationGracePeriodSeconds: 10
+  containers:
+  - name: netctr
+    image: mizarnet/testpod
+    ports:
+    - containerPort: 9001
+      protocol: TCP
+    - containerPort: 5001
+      protocol: UDP
+    - containerPort: 7000
+      protocol: TCP
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: netpod2
+  labels:
+    app: netpod
+spec:
+  affinity:
+    podAntiAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+      - labelSelector:
+          matchExpressions:
+          - key: podkey
+            operator: In
+            values:
+            - netpodkey1
+        topologyKey: kubernetes.io/hostname
+  restartPolicy: OnFailure
+  terminationGracePeriodSeconds: 10
+  containers:
+  - name: netctr
+    image: mizarnet/testpod
+    ports:
+    - containerPort: 9001
+      protocol: TCP
+    - containerPort: 5001
+      protocol: UDP
+    - containerPort: 7000
+      protocol: TCP
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: netpod3
+  labels:
+    app: netpod
+spec:
+  affinity:
+    podAffinity:
+      requiredDuringSchedulingIgnoredDuringExecution:
+      - labelSelector:
+          matchExpressions:
+          - key: podkey
+            operator: In
+            values:
+            - netpodkey1
+        topologyKey: kubernetes.io/hostname
+  restartPolicy: OnFailure
+  terminationGracePeriodSeconds: 10
+  containers:
+  - name: netctr
+    image: mizarnet/testpod
+    ports:
+    - containerPort: 9001
+      protocol: TCP
+    - containerPort: 5001
+      protocol: UDP
+    - containerPort: 7000
+      protocol: TCP
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: netsvc
+spec:
+  selector:
+    app: netpod
+  ports:
+    - name: tcpapp
+      protocol: TCP
+      port: 9001
+      targetPort: 9001
+    - name: udpapp
+      protocol: UDP
+      port: 5001
+      targetPort: 5001
+    - name: httpapp
+      protocol: TCP
+      port: 7000
+      targetPort: 7000
+```
