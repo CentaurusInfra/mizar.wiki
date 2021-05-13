@@ -26,6 +26,8 @@ The following criteria defines the parameters that measure health of a single Ku
     - nc <service ip> 9001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
     - nc -u <service ip> 5001 can load-balance TCP to all three pods - netpod1, netpod2, netpod3
 
+1. The below netpod.yaml pod deployment is deleted and created successfully 5 times. Each time upon delete, all the pod objects are terminated and removed. Each time upon create, all three pod objects are in Running state, have IP, and can ping each other. 
+
 1. Passes the Network Policy health criteria (TODO: Cathy to update details)
 
 ---
