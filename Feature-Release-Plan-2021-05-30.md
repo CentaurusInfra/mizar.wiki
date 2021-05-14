@@ -387,3 +387,24 @@ Hong:
 
 Wei:
   - Ramping up, no blocking issues.
+
+## 05/14/2021
+Vinay:
+  - Partially working prototype of steering low priority traffic into TC framework for EDT rate-limiting is done.
+    - Facing issue with bpf_debug causing agent XDP program to fail to load. Debugging..
+
+Phu:
+  - Mentoring & ramping up Wei.
+  - UW presentation and zeta meeting presentation went very well.
+  - PR out for fixing yaml. Needs review. Fixing it for kind-setup.
+
+Cathy:
+  - PR merged.
+  - Mizar code changes and then testing.
+
+Hong:
+  - PR for plumbing labels for egress processing done and submitted.
+  - Plumb the labels data to ingress XDP maps and do e2e tests.
+
+Wei:
+  - Ramping up. Tried out arktos-mizar with Cathy's help in AWS.
