@@ -408,3 +408,31 @@ Hong:
 
 Wei:
   - Ramping up. Tried out arktos-mizar with Cathy's help in AWS.
+
+## 05/18/2021
+Vinay:
+  - Partially working prototype of steering low priority traffic into TC framework for EDT rate-limiting is done.
+    - Filed [issue](https://github.com/CentaurusInfra/mizar/issues/485) for benchmark=True causing _agent XDP program to load. We can look at this after 5/30.
+    - Ping drop in the TC slow path was due to bridge calling into iptables. Disabled iptables and things work.
+    - Writing EDT program for slow path.
+
+Phu:
+  - Mentoring & ramping up Wei.
+  - PR out for fixing yaml. Needs review. Fixed it for kind-setup.
+    - [ ] Resolve conflicts and update PR.
+    - [ ] Wei will help test the change in kind & real-cluster in AWS.
+  - Working on USTC tasks (tail-call to offloaded XDP program) & CI.
+
+Cathy:
+  - PR merged.
+  - Mizar code changes done. 
+  - Deployment scripts need changes to test the mizar and arktos changes together.
+    - Phu can help with it once done with his work.
+
+Hong:
+  - Plumb the labels data to ingress XDP maps and do e2e tests.  
+    - Running into issues with plumbing data to maps. Investigating..
+
+Wei:
+  - Ramping up. Tried out arktos-mizar with Cathy's help in AWS.
+  - Will work with Phu to test kind-setup & deploy.yaml in AWS.
