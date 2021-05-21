@@ -21,4 +21,19 @@
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     - [ ] FW
 1. Create a wiki to track collaboration discussion and AI's.
-    - [ ] Vinay will do this.
+    - [x] Vinay will do this.
+
+## 04/29/2021
+
+1. What exactly does it mean when Netronome does not support XDP_REDIRECT? - Owner: Vinay/Phu
+    - [x] Answer: Phu determined that it does not work both ways
+      - Egress traffic cannot be XDP_REDIRECT'd to Netronome
+      - XDP program offloaded to Netronome cannot XDP_REDIRECT traffic to a Pod interface veth 
+1. What exactly does Netronome offload support on egress path?
+    - [x] Nothing.
+1. Can we redirect to Rx of H/W NIC and run XDP encapsulate during Rx and then actually put such a packet on Tx path?
+    - Answer: USTC investigated and the answer is this does not work.
+1. Understand in detail how exactly XDP_REDIRECT works. - Vinay / USTC 
+    - [x] Answer see: http://vger.kernel.org/lpc_net2018_talks/presentation-lpc2018-xdp-future.pdf
+1. Do two endpoints on same droplet (node) communicate directly without going to bouncer?
+    - [x] Answer: Phu investigated - the first packet goes to bouncer, subsequent packets go directly to the host that contains the destination Pod (endpoint)
