@@ -10,6 +10,15 @@
 
 ## 05/20/2021
 
+1. Which Netronome (25G / 40G / another alternative) NICs should USTC buy? How many?
+    - Buy 40G x 3 Netronome NICs Agilio CX 1/2x40GbE.
+    - Buy recommended QSFP cables: https://www.netronome.com/products/cable-matrix/
+1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
+    - [ ] Phu is working on it. We may need 3 XDP programs to make this work... investigating.
+1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+    - [ ] FW/USTC.
+1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
+    - [ ] FW. No obvious limitation found, needs a more thorough comb through.
 
 ## 05/13/2021
 
