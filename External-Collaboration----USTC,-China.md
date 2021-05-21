@@ -12,3 +12,13 @@
 
 
 ## 05/13/2021
+
+1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
+    - USTC: They think this is not possible.
+    - [ ] Phu will try it out. As of now, Netronome NICs don't support tail-call or XDP_REDIRECT.
+1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+    - [ ] FW/USTC.
+1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
+    - [ ] FW
+1. Create a wiki to track collaboration discussion and AI's.
+    - [ ] Vinay will do this.
