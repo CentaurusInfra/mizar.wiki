@@ -469,3 +469,36 @@ Hong:
 Wei:
   - Ramping up.
   - Will work with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster).
+
+
+## 05/25/2021
+Vinay:
+  - Partially working prototype of steering low priority traffic into TC framework for EDT rate-limiting is done.
+    - Working on code changes to add mizar bridge, attach tc edt program to eth0.
+      - Planning to send out a draft-PR tomorrow.
+    - [ ] Send docker credentials to Phu for image update.
+
+Phu:
+  - Mentoring & ramping up Wei.
+    - [ ] Wei to try it in real-cluster (latest k8s) in AWS.
+  - Working on USTC tasks (tail-call to offloaded XDP program) & CI.
+  - Working on CI test framework.
+  - Peng Du gave us an overview.
+  - Phu out Thu/Fri. 
+
+Cathy:
+  - [ ] Arktos deployment PR needs review.
+  - [ ] PR for param-diff issues.
+  - PRs merged in arktos repo.
+  - Deployment scripts need changes to test the mizar and arktos changes together.
+
+Hong:
+  - Plumb the labels data to ingress XDP maps and do e2e tests.  
+    - PR merged.
+    - Will demo simple policy (calico example) on Friday.
+    - [ ] Review next PR that decides whether to pass or block traffic.
+
+Wei:
+  - Working with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster).
+    - Recommend using t2.2xlarge , and t3.2xlarge for future iterations. 
+    - Experimenting with XDP offload in Netronome.
