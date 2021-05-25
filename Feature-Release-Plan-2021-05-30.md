@@ -488,9 +488,10 @@ Phu:
 
 Cathy:
   - [ ] Arktos deployment PR needs review.
-  - [ ] PR for param-diff issues.
+  - [ ] PR for param-diff issues needs review.
   - PRs merged in arktos repo.
   - Deployment scripts need changes to test the mizar and arktos changes together.
+  - Issue with Pod from store does not have pod IP. Hong Chang suggested trying to find endpoint for pod and taking the IP from there. 
 
 Hong:
   - Plumb the labels data to ingress XDP maps and do e2e tests.  
