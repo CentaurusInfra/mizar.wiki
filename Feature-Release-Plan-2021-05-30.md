@@ -503,3 +503,33 @@ Wei:
   - Working with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster).
     - Recommend using t2.2xlarge , and t3.2xlarge for future iterations. 
     - Experimenting with XDP offload in Netronome.
+
+## 05/27/2021
+Vinay:
+  - Sent out [PR 492](https://github.com/CentaurusInfra/mizar/pull/492) for review covering the low priority b/w limiting feature.
+  - [x] Send docker credentials to Phu for image update.
+
+Phu:
+  - Mentoring & ramping up Wei.
+    - [x] Wei tried Phu's change (latest k8s) in AWS. It works now.
+  - Working on USTC tasks (tail-call to offloaded XDP program).
+  - Working on CI test framework (Travis doing pay-mode, using github actions)
+  - Phu out Thu/Fri.
+
+Cathy:
+  - [ ] Arktos deployment PR needs review.
+  - [ ] PR for param-diff issues needs review.
+  - Deployment scripts need changes to test mizar and arktos changes together.
+  - Issue with Pod from store does not have pod IP. Hong Chang suggested trying to find endpoint for pod and taking the IP from there.
+
+Hong:
+  - Plumb the labels data to ingress XDP maps and do e2e tests. Found and fixed issue
+    - Will send updated PR.
+    - [ ] Review updated PR that decides whether to pass or block traffic.
+  - Plan to demo simple policy (calico example) on Friday is still on.
+
+Wei:
+  - Working with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster) - DONE.
+    - Recommend using t2.2xlarge , and t3.2xlarge for future iterations.
+    - Experimenting with XDP offload in Netronome.
+  - Help Vinay with TC EDT program bandwidth rate-limit configuration.
