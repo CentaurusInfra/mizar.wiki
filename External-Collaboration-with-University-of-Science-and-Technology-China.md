@@ -8,6 +8,22 @@
 
 # Meeting Notes
 
+## 05/27/2021
+
+1. Netronome docs say host does not have access to offloaded maps. Does this affect network policy?
+    - Vinay: It should not as long as policy code is able to autonomously make accept/deny decision, and delegate to host if it cannot decide.
+1. Issue in slack: https://mizar-group.slack.com/archives/CMNECC8JF/p1620553802093900
+    - USTC will retry after Phu's fix.
+1. Best way to get started with XDP (outside of Mizar)
+    - See tutorial https://github.com/xdp-project/xdp-tutorial
+1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
+    - [ ] Phu is working on it. We may need 3 XDP programs to make this work. No update yet because heads down on 5/30 release work.
+1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+    - [ ] FW/USTC.
+1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
+    - [ ] FW. No obvious limitation found, needs a more thorough comb through.
+
+
 ## 05/20/2021
 
 1. Which Netronome (25G / 40G / another alternative) NICs should USTC buy? How many?
