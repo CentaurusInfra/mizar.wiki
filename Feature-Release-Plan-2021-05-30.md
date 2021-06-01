@@ -555,10 +555,7 @@ Hong:
   - Plumb the labels data to ingress XDP maps and do e2e test.
     - [ ] PR in review. Cathy/Phu will review today.
   - Demo on 5/28 went well. Thanks!
-  - Working on another round of E2E tests.
+  - Working on another round of E2E tests. Automate possible? "make teste2e"
 
 Wei:
-  - Working with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster) - DONE.
-    - Recommend using t2.2xlarge , and t3.2xlarge for future iterations.
-    - Experimenting with XDP offload in Netronome.
   - Help Vinay with TC EDT program bandwidth rate-limit configuration.
