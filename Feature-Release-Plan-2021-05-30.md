@@ -533,3 +533,32 @@ Wei:
     - Recommend using t2.2xlarge , and t3.2xlarge for future iterations.
     - Experimenting with XDP offload in Netronome.
   - Help Vinay with TC EDT program bandwidth rate-limit configuration.
+
+
+## 05/29/2021
+Vinay:
+  - Sent out [PR 492](https://github.com/CentaurusInfra/mizar/pull/492) for review covering the low priority b/w limiting feature.
+  - Working on automated unit tests and e2e tests.
+  - [ ] I will schedule time for reviewing PR 492.
+
+Phu:
+  - Working on USTC tasks (tail-call to offloaded XDP program).
+  - Working on CI test framework (Travis doing pay-mode, using github actions)
+
+Cathy:
+  - [ ] Arktos deployment PR needs review. Vinay will review by Thursday.
+  - [ ] PR for param-diff issues needs review. (This can wait post 5/30 release)
+  - (Post 5/30) Deployment scripts need changes to test mizar and arktos changes together.
+  - (Post 5/30) Issue with Pod from store does not have pod IP. Hong Chang suggested trying to find endpoint for pod and taking the IP from there.
+
+Hong:
+  - Plumb the labels data to ingress XDP maps and do e2e test.
+    - [ ] PR in review. Cathy/Phu will review today.
+  - Demo on 5/28 went well. Thanks!
+  - Working on another round of E2E tests.
+
+Wei:
+  - Working with Phu to test kind-setup & deploy.yaml in AWS with k8s latest release (kubeadm cluster) - DONE.
+    - Recommend using t2.2xlarge , and t3.2xlarge for future iterations.
+    - Experimenting with XDP offload in Netronome.
+  - Help Vinay with TC EDT program bandwidth rate-limit configuration.
