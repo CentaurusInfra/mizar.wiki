@@ -558,4 +558,8 @@ Hong:
   - Working on another round of E2E tests. Automate possible? "make teste2e"
 
 Wei:
-  - Help Vinay with TC EDT program bandwidth rate-limit configuration.
+  - Helping Vinay with TC EDT program bandwidth rate-limit configuration.
+    - Clean kind-setup works. Able to try out my code and verify iperf works, ping works.
+      - Working on modifying trn_edt_tc.c to figure out iperf bandwidth - rate limit BPS disconnect.
+      - Add code to configure egress bandwidth bps from usermode instead of default/fixed kernel mode.
+  - Translating slides from Tencent.
