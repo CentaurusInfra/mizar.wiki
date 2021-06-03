@@ -3,23 +3,23 @@
 1. **Label based network policies – Security Groups for IaaS network**
     - **Owner: Hong Chang**
     - **Summary:** Insert a label (uint/uint64) into packet's GENEVE header options / encap IP options to speed-up ingress policy enforcement
-      - Status:
-        - Requirement clear, 5/30 scope identified.
-        - Design doc complete and reviewed - See [Label-based Network Policies](https://docs.google.com/document/d/1YlD1nxOPGqepNX8ipxYuu4TPKANnVSm1ASaEpNPCbUI/edit#heading=h.ybvjl4ny33gh).
-        - Coding in progress, on-track.
+    - Status:
+      - Requirement clear, 5/30 scope identified.
+      - Design doc complete and reviewed - See [Label-based Network Policies](https://docs.google.com/document/d/1YlD1nxOPGqepNX8ipxYuu4TPKANnVSm1ASaEpNPCbUI/edit#heading=h.ybvjl4ny33gh).
+      - Coding compete and checked-in.
+      - Integration testing in progress.
 1. **Bandwidth QoS monitor & control (for container networking)**
     - **Owner: Vinay**
     - **Summary:** Guarantee network bandwidth for high priority containers
-      - Status:
-        - Requirement clear, 5/30 scope OK.
-        - Design doc complete, shared for review. - See [Bandwidth QoS for Kubernetes Pods](https://docs.google.com/document/d/1zpmKGAYlm5V6M1yfNU0ES_Af1t8YM69oUJrow2sJtu0/edit#heading=h.o8wknoxrt1ji)
-        - Implemented deployment of [K8s cluster in AWS with Mizar as CNI](https://github.com/vinaykul/kubernetes/commits/aws-perf-tests-v1.19.2)
-          - **Single yaml Mizar deployment does not work. Investigating..**
-        - Prototyping is in progress
-          - **This is a risk for 5/30**
-          - Planning to scope down deliverable somewhat.
-    - **Summary:** Adjust low-priority pod bandwidth dynamically based on high-priority usage.
-      - Post 5/30.
+    - Status:
+      - Requirement clear, 5/30 scope OK.
+      - Design doc complete. See [Bandwidth QoS for Kubernetes Pods](https://docs.google.com/document/d/1zpmKGAYlm5V6M1yfNU0ES_Af1t8YM69oUJrow2sJtu0/edit#heading=h.o8wknoxrt1ji)
+      - Coding complete.
+        - Scoped down deliverable to the core feature.
+          - High priority pods bw usage and low priority quota adjustment moved to next release.
+      - PR in review. Integration testing in progress.
+      - Implemented deployment of [K8s cluster in AWS with Mizar as CNI](https://github.com/vinaykul/kubernetes/commits/aws-perf-tests-v1.19.2)
+        - **Single yaml Mizar deployment does not work in my case (works with kubeadm manual cluster). Investigating..**
 1. **Mizar Stability and Robustness**
     - **Owner: Phu**
     - **Summary:** Improvements to Mizar so that it works in a stable, robust manner for Arktos and upstream K8s.
@@ -27,22 +27,25 @@
       - Investigate and fix the broken Mizar CNI.
       - Fix reliability issues causing 'kind-setup.sh' & 'kind-setup.sh dev'
       - Investigate and fix issues causing coredns and lpp pods to not come up and run successfully.
-
+    - Status:
+      - Coding complete and checked in.
+      - Investigating corner-case issues.
 1. **Network Policy Support for Arktos**
     - **Owner: Cathy**
     - **Summary:** Network Controller changes to add network policy support in Arktos. Design & implement.
-      - Status:
-        - Design doc complete and reviewed. See [Mizar Network Policies Support in Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/design/dp_network_policy_arktos_mizar_int.md)
-        - Prototyping in progress.
+    - Status:
+      - Design doc complete and reviewed. See [Mizar Network Policies Support in Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/design/dp_network_policy_arktos_mizar_int.md)
+      - Prototyping in progress.
+      - Cut from 5/30 release due to unforeseen issues delaying schedule.
 1. **Mizar <--> Arktos improvements**
     - **Owner: Community effort (C2C + our team)**
     - **Summary:** Identify bugs and improvements to get Mizar working for Arktos
       - Working on simplifying [single-node Mizar setup for Arktos](https://github.com/CentaurusInfra/mizar/blob/dev-next/docs/guide/arktos_mizar_installation_single.md).
-      - Status:
-        - Not 5/30 scoped, on-going effort.
-        - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
+    - Status:
+      - Not 5/30 scoped, on-going effort.
+      - Identified a few tasks C2C can help with and contribute to Mizar/Arktos projects, engaging with them during weekly community 
  eetings and on slack.
-          - [Investigate if Mizar single yaml really needs privileged containers](https://github.com/CentaurusInfra/mizar/issues/467)
+        - [Investigate if Mizar single yaml really needs privileged containers](https://github.com/CentaurusInfra/mizar/issues/467)
 ---
 1. **Mizar Performance Test & eBPF/XDP offloading to NIC card - DE-PRIORITIZED FOR 5/30 DUE TO BLOCKING ISSUES**
     - **Owner: Phu**
