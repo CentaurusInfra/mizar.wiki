@@ -566,3 +566,34 @@ Wei:
       - Working on modifying trn_edt_tc.c to figure out iperf bandwidth - rate limit BPS disconnect.
       - Add code to configure egress bandwidth bps from usermode instead of default/fixed kernel mode.
   - Translating slides from Tencent.
+
+
+## 06/03/2021
+Vinay:
+  - Sent out [PR 496](https://github.com/CentaurusInfra/mizar/pull/496) - code cleanup.
+  - Working on e2e tests.
+  - [x] I will schedule time for reviewing PR 492.
+
+Phu:
+  - [ ] PR for single yaml and docker image updated
+  - [ ] PR for the bug fixes
+  - Working on CI test framework with github actions.
+  - USTC collab (tail-call to offloaded XDP program) .. gonna do this next week.
+
+Cathy:
+  - [ ] Arktos deployment PR needs review. Vinay will review by Thursday.
+  - [ ] PR for param-diff issues needs review. (This can wait post 5/30 release)
+  - Fixed failing network policy unit tests. PR ready for review.
+  - (Post 5/30) Deployment scripts need changes to test mizar and arktos changes together.
+  - (Post 5/30) Issue with Pod from store does not have pod IP. Hong Chang suggested trying to find endpoint for pod and taking the IP from there.
+
+Hong:
+  - Plumb the labels data to ingress XDP maps and do e2e test.
+    - [x] PR in review. Cathy/Phu will review today.
+  - [ ] Need to do another round of E2E test after Vinay's PR is merged.
+
+Wei:
+  - Discussed Tencent slides
+  - Overview of QoS project I have worked on. Potentially work on the next phase.
+  - Delete pod and create same pod again and it does not work.
+    - [ ] Create github issue with repro steps and details.
