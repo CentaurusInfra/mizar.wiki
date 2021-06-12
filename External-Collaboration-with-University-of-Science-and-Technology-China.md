@@ -12,8 +12,9 @@
 ## 06/10/2021
 1. Discussed limitations of tail-call for statistics
     - Vinay: We should have separate XDP program that does statistics gathering. (Separation of concerns design principle)
-    - Phu: Statistics gathering program should not have to deal with packet forwarding decisions
-1. DPDK performance test update - they are working on it.
+    - Phu: Statistics gathering program should not have to deal with packet forwarding decisions.
+    - [ ] Discuss this offline.
+1. DPDK performance test update - USTC is working on it.
 1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
     - [ ] FW/USTC. USTC not received card yet - ETA next week.
 1. Questions about kind-setup.
@@ -22,13 +23,18 @@
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
     - [ ] Phu is working on it, laptop broke down. ETA next week.
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
-    - [ ] Owner Wei: No obvious limitation found, needs a more thorough comb through.
-      -  Phu: Cannot offload ingress transit XDP right now to test offloadability of bouncer/divider only functionality. Code needs refactoring.
+    -  Phu: We cannot offload ingress transit XDP program right now to test offload-ability of bouncer/divider only functionality.
+      - Code needs refactoring because transit XDP does both ingress and bouncer/divider functionality.
+        - XDP_REDIRECT / bpf_tail_call usage in code.
+    - [ ] Owner Wei: Needs investigation.
+      - Check if bouncer / divider functionality does the following:
+        - Uses any XDP actions not supported by NN.
+        - Uses any BFP helper functions that are not supported by NN.
 1. FW (Wei) working on determining where egress XDP support is currently in linux kernel.
-    - Looking into it.
-    - Ask kernel community where they are with adding support.
+    - [ ] Investigating. Ask kernel community where they are with adding support.
     - Should we get involved / drive this?
-1. Qian: Create issue for multitenancy Mizar in mizar repo.
+1. Qian: Feature request for Mizar in the scope of next release.
+    - [ ] Qian will create issue for it in mizar repo.
 
 ## 06/03/2021
 
@@ -36,11 +42,11 @@
     - Vinay: It should not as long as policy code is able to autonomously make accept/deny decision, and delegate to host if it cannot decide.
     - Resolved. Wei tried it and we can make changes from usermode program. Phu responded in detail.
 1. Issue in slack: https://mizar-group.slack.com/archives/CMNECC8JF/p1620553802093900
-    - USTC will retry after Phu's fix.
+    - [x] USTC will retry after Phu's fix.
     - Resolved. USTC and FW tried it and works.
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
     - [ ] Phu is working on it. We may need 3 XDP programs to make this work. No update yet because heads down on 5/30 release work. ETA next week.
-1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+1. Can Netronome or another solution be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
     - [ ] FW/USTC. USTC waiting on card - ETA next week.
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     - [ ] FW. No obvious limitation found, needs a more thorough comb through.
@@ -57,7 +63,7 @@
     - See tutorial https://github.com/xdp-project/xdp-tutorial
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
     - [ ] Phu is working on it. We may need 3 XDP programs to make this work. No update yet because heads down on 5/30 release work.
-1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+1. Can Netronome or another solution be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
     - [ ] FW/USTC.
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     - [ ] FW. No obvious limitation found, needs a more thorough comb through.
@@ -70,7 +76,7 @@
     - Buy recommended QSFP cables: https://www.netronome.com/products/cable-matrix/
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
     - [ ] Phu is working on it. We may need 3 XDP programs to make this work... investigating.
-1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+1. Can Netronome or another solution be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
     - [ ] FW/USTC.
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     - [ ] FW. No obvious limitation found, needs a more thorough comb through.
@@ -80,8 +86,8 @@
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
     - USTC: They think this is not possible.
     - [ ] Phu will try it out. As of now, Netronome NICs don't support tail-call or XDP_REDIRECT.
-1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
-    - [ ] FW/USTC.
+1. Can Netronome or another solution be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
+    - [ ] FW/USTC investigating
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     - [ ] FW
 1. Create a wiki to track collaboration discussion and AI's.
