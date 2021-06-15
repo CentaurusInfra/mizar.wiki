@@ -14,6 +14,9 @@
     - **Summary:** Assign pods to VPCs
     - Status:
       - Clarifying requirements.
+1. Mizar CNI written in go
+    - **Owner: Hong Chang**
+    - **Summary: Mizar CNI is written in py, need to rewrite in go **
 1. **Performance comparison **
    - **Owner: Hong Chang**
    - Scope TBD.
