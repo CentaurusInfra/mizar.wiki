@@ -1,24 +1,49 @@
 # Goals
 
 1. **Bandwidth QoS monitor & control - enhancements **
-    - **Owner: Vinay**
+    - **Owner: Vinay / Wei**
     - **Summary:** Guarantee network bandwidth for high priority containers
-      - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits
-      - Design and add support for multiple priority levels
-      - Design and add mechanism to perform granular bandwidth classification and prioritization.
+      - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits - Vinay
+      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Wei
+      - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
     - Status:
       - Requirements mostly clear.
       - Working on finishing up monitoring / dynamic adjustment.
-1. **Multi-tenancy support in Mizar **
+1. **Kube-edge feature requirements **
     - **Owner: Phu**
-    - **Summary:** TBD
+    - **Summary:** Assign pods to VPCs
     - Status:
       - Clarifying requirements.
-1. **Mizar - Arktos integration **
-    - **Owner: Cathy**
+1. **Performance comparison **
+   - **Owner: Hong Chang**
+   - Scope TBD.
+1. **Automated tests & CI **
+    - **Owner: Phu**
+    - Scope TBD.
+1. **Stability and optimization goals** (Stretch)
+    - **Owner: TBD**
+    - **Summary: Various improvement **
+      - Remove dependence on “eth0” interface name in Mizar code
+      - Mizar deployment yaml create / delete / create (install & cleanup & install) in K8s
+      - Pod create-delete-create with Mizar networking in K8s
+      - Nice to have:
+        - Remove label options from Geneve frames when labels are not in use.
+        - Remove scaled ep and RTS options when not in use
+        - AWS setup - Intermittent connectivity failure on initial attempt from remote pod to a pod (iperf receiver / ping dest) is on same host as bouncer.
+          - root@ip-192-168-1-144:~# kubectl exec -ti netpod3 -- iperf3 -t 15 -u -p 8888 -c 20.0.0.82
+          - iperf3: error - unable to connect to server: No route to host
+
+1. **Hardware offload** (ongoing, not 8/30)
+   - **Owner: Wei/USTC **
+   - **Summary:** Offload bouncer/divider 
+1. **Mizar - Arktos integration ** (ongoing, not 8/30)
+    - **Owner: Vinay/C2C **
     - **Summary:** Get Mizar working with arktos for including network policy.
     - Status:
 
+
+
+---
 1. Mizar/Zeta Integration or converged into one data plane platform
 1. Complete Zeta DFT (stateful) features
 1. Support more types of Arktos Services (Cluster IP, Node Port and Load Balancing)
