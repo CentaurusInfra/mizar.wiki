@@ -81,6 +81,37 @@ Vinay:
   - [ ] Get rid of master branch, merge dev-next latest release to main branch.
   - [ ] 20.0.0.0 -> 10.0.0.0 .
   - [ ] coredns crashing - scaled endpoint regression.
+  - [x] Documentation cleanup
+  - [x] wiki for "Dev tips and tricks"
+  - [ ] Simple b/w accounting and adjustment for QoS project.
+
+Phu:
+  - Investigating Github actions issue with Azure.
+  - Agent tail-call offload to Netronome NIC.
+    - Does not work. Cannot add offloaded XDP program ID to jump table.
+  - Edge team and Alcor team questions.
+  - Create design doc for Qian's requirements.
+  - Qian's mizar as a service.
+  - Phu out July 5th - 17th.
+
+Cathy:
+  - Arktos<->Mizar integration, revert back to working version.
+  - Issue https://github.com/CentaurusInfra/mizar/pull/497 
+    - Try using gdb to debug.
+  - Issue https://github.com/CentaurusInfra/mizar/pull/487
+    - No progress yet.
+
+Hong:
+  - Investigating Dr. Xiong's suggestion on AWS advanced VPC idea.
+
+Wei:
+  - Following up with Netronome on special firmware - ticket filed.
+
+## 06/14/2021
+Vinay:
+  - [ ] Get rid of master branch, merge dev-next latest release to main branch.
+  - [ ] 20.0.0.0 -> 10.0.0.0 .
+  - [ ] coredns crashing - scaled endpoint regression.
   - [ ] Documentation cleanup and wiki for "Dev tips and tricks"
   - [ ] Simple b/w accounting and adjustment for QoS project.
 
