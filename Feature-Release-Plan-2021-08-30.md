@@ -1,42 +1,48 @@
 # Goals
 
-1. **Bandwidth QoS monitor & control - enhancements **
+1. **Bandwidth QoS monitor & control - enhancements**
     - **Owner: Vinay / Wei**
-    - **Summary:** Guarantee network bandwidth for high priority containers
+    - **Summary: Guarantee network bandwidth for high priority containers**
       - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits - Vinay
       - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Wei
       - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
-    - Status:
+    - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
 
-1. **Kube-edge feature requirements **
+1. **KubeEdge feature requirements**
     - **Owner: Phu**
-    - **Summary:** Assign pods to VPCs
-    - Status:
+    - **Summary: Assign pods to VPCs**
+    - **Status:**
       - Clarifying requirements.
 
-1. Mizar CNI in golang
+1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
-    - **Summary: Mizar CNI is written in py, need to rewrite in go **
+    - **Summary: Mizar CNI is written in py, need to rewrite in go**
+    - **Status:**
 
-1. **Automated tests & CI **
-    - **Owner: Phu / everyone**
-    - **Summary: Mizar CNI is written in py, need to rewrite in go **
+1. **Automated tests & CI**
+    - **Owner: Phu(lead) + everyone**
+    - **Summary: Framework + automated E2E tests**
+      - Add framework to run E2E tests locally and in CI
+      - Write E2E tests for existing features & new features (team)
+      - Deploy K8s(1.21)+Mizar in GCE or AWS via kube-up to facilitate easy E2E dev/testing in real cluster (Vinay) (**Stretch**)
+    - **Status:**
 
-1. **Performance Metrics and Comparison ** (Stretch)
+1. **Performance Metrics and Comparison** (Stretch)
     - **Owner: Hong Chang**
-    - Summary: Data-plane perf comparison, control-plane perf numbers
+    - **Summary: Data-plane perf comparison, control-plane perf numbers**
       - Throughput performance comparison (data-plane) - use dedicated VMs?
         - Mizar vs Cilium
         - Mizar vs OVN-K8s/OVS - we have this, but we may need to get numbers in dedicated VMs 
         - Mizar vs Calico
-    - Scalability performance comparison (control-plane)
-      - Get numbers - measure different parameters.
+      - Scalability performance comparison (control-plane)
+        - Numbers for Mizar - measure different perf metrics (scope TBD)
+    - **Status:**
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
-    - **Summary: Various improvements **
+    - **Summary: Various improvements**
       - Remove dependence on “eth0” interface name in Mizar code
       - Mizar deployment yaml create / delete / create (install & cleanup & install) in K8s
       - Pod create-delete-create with Mizar networking in K8s
@@ -48,14 +54,14 @@
           - iperf3: error - unable to connect to server: No route to host
 
 1. **Hardware offload** (ongoing, not 8/30)
-   - **Owner: Wei/USTC **
-   - **Summary:** Offload bouncer/divider
+    - **Owner: Wei(lead) + USTC**
+    - **Summary: Offload bouncer/divider**
+    - **Status:**
 
-1. **Mizar - Arktos integration ** (ongoing, not 8/30)
-    - **Owner: Vinay/C2C **
-    - **Summary:** Get Mizar working with arktos for including network policy.
-    - Status:
-
+1. **Mizar - Arktos integration** (ongoing, not 8/30)
+    - **Owner: Vinay + Click2Cloud**
+    - **Summary: Get Mizar working with Arktos (including network policy).**
+    - **Status:**
 
 ---
 
