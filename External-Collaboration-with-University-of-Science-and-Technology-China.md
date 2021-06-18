@@ -9,6 +9,27 @@
 
 # Meeting Notes
 
+## 06/17/2021
+1. Questions about kind-setup.
+    - [x] Owner Vinay: Create a "Dev tips and tricks" document.
+      - [https://github.com/CentaurusInfra/mizar/wiki/Mizar-Developer-Tips-&-Tricks](https://github.com/CentaurusInfra/mizar/wiki/Mizar-Developer-Tips-&-Tricks)
+    - [ ] Owner Vinay: Cleanup existing docs on how to run Mizar in a) kind-setup , b) AWS Ubuntu 18.04.05.
+1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
+    - [x] No, this is not possible. We cannot add ID of offloaded XDP program to the jump table.
+1. Discussed questions from slack channel.
+1. DPDK discussion to continue over slack channel.
+1. USTC received the Netronome cards and switch.
+    - Phu: We cannot update offloaded BFP maps from host without special firmware.
+    - [ ] USTC: Need to request custom firmware for NN support team (open a support ticket)
+1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
+    - [ ] Owner Wei: Needs investigation.
+      - Check if bouncer / divider functionality does the following:
+        - Uses any XDP actions not supported by NN.
+        - Uses any BFP helper functions that are not supported by NN.
+1. FW (Wei) working on determining where egress XDP support is currently in linux kernel.
+    - [ ] XDP is being actively developed feature in Linux kernel, need to better understand where they are with egress XDP support b4 asking for this feature.
+
+
 ## 06/10/2021
 1. Discussed limitations of tail-call for statistics
     - Vinay: We should have separate XDP program that does statistics gathering. (Separation of concerns design principle)
@@ -16,12 +37,12 @@
     - [ ] Discuss this offline.
 1. DPDK performance test update - USTC is working on it.
 1. Can we use Netronome or another solution can be used to offload transit-switch (bouncer) and transit-router (divider) functionality?
-    - [ ] FW/USTC. USTC not received card yet - ETA next week.
+    - [x] FW/USTC. USTC not received card yet - ETA next week.
 1. Questions about kind-setup.
-    - [ ] Owner Vinay: Create a "Dev tips and tricks" document.
+    - [x] Owner Vinay: Create a "Dev tips and tricks" document.
     - [ ] Owner Vinay: Cleanup existing docs on how to run Mizar in a) kind-setup , b) AWS Ubuntu 18.04.05.
 1. Can XDP program on transit-agent on pod veth execute a tail-call to jump and execute an EDT program running on Netronome NIC?
-    - [ ] Phu is working on it, laptop broke down. ETA next week.
+    - [x] Phu is working on it, laptop broke down. ETA next week.
 1. Does Netronome have any unknown limitations that prevent bouncer/divider offload?
     -  Phu: We cannot offload ingress transit XDP program right now to test offload-ability of bouncer/divider only functionality.
       - Code needs refactoring because transit XDP does both ingress and bouncer/divider functionality.
@@ -34,7 +55,7 @@
     - [ ] Investigating. Ask kernel community where they are with adding support.
     - Should we get involved / drive this?
 1. Qian: Feature request for Mizar in the scope of next release.
-    - [ ] Qian will create issue for it in mizar repo.
+    - [x] Qian will create issue for it in mizar repo.
 
 ## 06/03/2021
 
