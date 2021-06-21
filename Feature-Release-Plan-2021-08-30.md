@@ -76,7 +76,7 @@
 
 # Scrum meeting notes
 
-## 06/14/2021
+## 06/17/2021
 Vinay:
   - [ ] Get rid of master branch, merge dev-next latest release to main branch.
   - [ ] 20.0.0.0 -> 10.0.0.0 .
