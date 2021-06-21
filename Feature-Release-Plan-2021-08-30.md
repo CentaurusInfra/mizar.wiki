@@ -4,7 +4,7 @@
     - **Owner: Vinay / Wei**
     - **Summary: Guarantee network bandwidth for high priority containers**
       - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits - Vinay
-      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Wei
+      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Vinay to take over.
       - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
     - **Status:**
       - Requirements mostly clear.
@@ -75,6 +75,33 @@
 ---
 
 # Scrum meeting notes
+
+## 06/21/2021
+Vinay:
+  - [ ] 20.0.0.0 -> 10.0.0.0
+  - [ ] Documentation cleanup
+  - [ ] coredns crashing - scaled endpoint regression.
+  - [ ] Simple b/w accounting and adjustment for QoS project.
+  - [ ] Get rid of master branch, merge dev-next latest release to main branch.
+  - [ ] Create a location for storing team stuff (NN special firmware etc)
+
+Phu:
+  - Investigating Github actions issue with Azure.
+    - ping test does not run successfully.
+  - Create design doc for Qian's requirements.
+  - Qian's mizar as a service.
+  - Phu out July 1st - 17th.
+
+Hong:
+  - [ ] To look into how py CNI works, scope out the work to write in go.
+    - Look at flannel or another CNI for reference.
+  - Investigating Dr. Xiong's suggestion on AWS advanced VPC idea.
+
+Wei:
+  - Following up with Netronome on special firmware - ticket filed.
+  - bpf_map_update from XDP datapath uses spinlock which kills perf.
+  - We have updated version of firmware.
+
 
 ## 06/17/2021
 Vinay:
