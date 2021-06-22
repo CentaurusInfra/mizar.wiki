@@ -27,10 +27,12 @@
       - Add framework to run E2E tests locally and in CI
       - Write E2E tests for existing features & new features (team)
       - Deploy K8s(1.21)+Mizar in GCE or AWS via kube-up to facilitate easy E2E dev/testing in real cluster (Vinay) (**Stretch**)
+        - Automated deployment can help perf testing as well
+        - Very long stretch for 8/30
     - **Status:**
 
 1. **Performance Metrics and Comparison** (Stretch)
-    - **Owner: Hong Chang**
+    - **Owner: Hong Chang / Wei**
     - **Summary: Data-plane perf comparison, control-plane perf numbers**
       - Throughput performance comparison (data-plane) - use dedicated VMs?
         - Mizar vs Cilium
