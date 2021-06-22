@@ -28,6 +28,7 @@
         - Uses any BFP helper functions that are not supported by NN.
 1. FW (Wei) working on determining where egress XDP support is currently in linux kernel.
     - [ ] XDP is being actively developed feature in Linux kernel, need to better understand where they are with egress XDP support b4 asking for this feature.
+1. [ ] USTC trying to understand the IP address for host-ep being same as eth0 IP/32. Why do we do this?
 
 
 ## 06/10/2021
