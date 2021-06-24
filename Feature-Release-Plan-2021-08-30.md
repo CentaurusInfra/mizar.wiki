@@ -78,6 +78,21 @@
 
 # Scrum meeting notes
 
+## 06/24/2021
+Vinay:
+  - Finishing up b/w QoS configuration, hitting issues in CLI.
+
+Phu:
+  - Github actions VMs cannot allocated agent metadata BPF maps. 2 cores/3G (low) resources.
+  - Will use self-hosted VM instead.
+
+Wei:
+  - Exploring what LT ideas to pick up and work on.
+
+Hong:
+  - Ramping up on CNI - how it works. IPAM.
+
+
 ## 06/21/2021
 Vinay:
   - [ ] 20.0.0.0 -> 10.0.0.0
