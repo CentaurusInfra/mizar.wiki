@@ -1,10 +1,10 @@
 # Goals
 
 1. **Bandwidth QoS monitor & control - enhancements**
-    - **Owner: Vinay / Wei**
+    - **Owner: Vinay**
     - **Summary: Guarantee network bandwidth for high priority containers**
       - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits - Vinay
-      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Vinay to take over.
+      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Vinay.
       - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
     - **Status:**
       - Requirements mostly clear.
