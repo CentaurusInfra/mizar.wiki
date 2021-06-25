@@ -9,6 +9,14 @@
 
 # Meeting Notes
 
+## 06/23/2021
+1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
+    - [ ] Mada will give us a doc of use-cases.
+1. USTC question on slack regarding limitations of NN XDP support.
+    - Workaround: Implementing required BPF functionality not supported by NN will increase XDP program size and may hit limit. Needs investigation. 
+    - [ ] USTC/Wei is investigating this. Can we refactor bouncer/divider code?
+1. 
+
 ## 06/17/2021
 1. Questions about kind-setup.
     - [x] Owner Vinay: Create a "Dev tips and tricks" document.
