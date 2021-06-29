@@ -9,17 +9,20 @@
     - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
+      - 20% complete
 
 1. **KubeEdge feature requirements**
     - **Owner: Phu**
     - **Summary: Assign pods to VPCs**
     - **Status:**
       - Clarifying requirements.
+      - 0% complete
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
     - **Summary: Mizar CNI is written in py, need to rewrite in go**
     - **Status:**
+      - 10% complete
 
 1. **Automated tests & CI**
     - **Owner: Phu(lead) + everyone**
@@ -30,6 +33,8 @@
         - Automated deployment can help perf testing as well
         - Very long stretch for 8/30
     - **Status:**
+      - 90% complete on CI framework
+      - ??% on tests
 
 1. **Performance Metrics and Comparison** (Stretch)
     - **Owner: Hong Chang / Wei**
@@ -41,6 +46,7 @@
       - Scalability performance comparison (control-plane)
         - Numbers for Mizar - measure different perf metrics (scope TBD)
     - **Status:**
+      - 5% complete
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
@@ -64,6 +70,7 @@
     - **Owner: Vinay + Click2Cloud**
     - **Summary: Get Mizar working with Arktos (including network policy).**
     - **Status:**
+      - 10% complete (looking optimistic)
 
 ---
 
