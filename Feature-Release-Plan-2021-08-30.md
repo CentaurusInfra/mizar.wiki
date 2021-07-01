@@ -85,6 +85,7 @@
 
 # Scrum meeting notes
 
+
 ## 06/24/2021
 Vinay:
   - Finishing up b/w QoS configuration, hitting issues in CLI.
@@ -99,6 +100,19 @@ Wei:
 Hong:
   - Ramping up on CNI - how it works. IPAM.
 
+## 07/01/2021
+Vinay:
+  - [ ] Bandwidth QoS work going on. 80% complete.
+  - Working with kubeEdge to help them on mizar setup.
+
+Wei:
+  - Performance comparison plan document
+    - ETA 07/08.
+  - Understanding the difference between our management plane and Alcor management plane.
+
+Hong:
+  - On vacation next Tue, Wed.
+  - Complete design doc with "pseudocode" of what actions are taken on cmdAdd / cmdDel.
 
 ## 06/21/2021
 Vinay:
