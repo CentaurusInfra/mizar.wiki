@@ -9,13 +9,20 @@
 
 # Meeting Notes
 
+## 07/01/2021
+1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
+    - [ ] Mada will give us a doc of use-cases. We need to follow up with them about doc.
+1. USTC got firmware from Netronome and ran into issues installing it.
+    - Suggested clean-install. Followup on slack.
+1. Refactoring bouncer/divider code status:
+    - No updates. Action items not clear. Ownership not clear.
+
 ## 06/23/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
     - [ ] Mada will give us a doc of use-cases.
 1. USTC question on slack regarding limitations of NN XDP support.
     - Workaround: Implementing required BPF functionality not supported by NN will increase XDP program size and may hit limit. Needs investigation. 
-    - [ ] USTC/Wei is investigating this. Can we refactor bouncer/divider code?
-1. 
+    - [ ] USTC/Wei is investigating this. Can we refactor bouncer/divider code? 
 
 ## 06/17/2021
 1. Questions about kind-setup.
