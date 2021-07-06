@@ -36,7 +36,7 @@
       - 90% complete on CI framework
       - ??% on tests
 
-1. **Performance Metrics and Comparison** (Stretch)
+1. **Performance Metrics and Comparison** (scoping for 8/30)
     - **Owner: Hong Chang / Wei**
     - **Summary: Data-plane perf comparison, control-plane perf numbers**
       - Throughput performance comparison (data-plane) - use dedicated VMs?
