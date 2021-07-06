@@ -37,7 +37,7 @@
       - ??% on tests
 
 1. **Performance Metrics and Comparison** (scoping for 8/30)
-    - **Owner: Hong Chang / Wei**
+    - **Owner: Wei**
     - **Summary: Data-plane perf comparison, control-plane perf numbers**
       - Throughput performance comparison (data-plane) - use dedicated VMs?
         - Mizar vs Cilium
