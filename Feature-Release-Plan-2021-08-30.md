@@ -42,7 +42,6 @@
       - Throughput performance comparison (data-plane) - use dedicated VMs?
         - Mizar vs Cilium
         - Mizar vs OVN-K8s/OVS - we have this, but we may need to get numbers in dedicated VMs 
-        - Mizar vs Calico
       - Scalability performance comparison (control-plane)
         - Numbers for Mizar - measure different perf metrics (scope TBD)
     - **Status:**
