@@ -17,7 +17,8 @@
 1. Refactoring bouncer/divider code status:
     - FW investigating new XDP feature(support multiple XDP programs in one interface); build an environment with bouncer/divider flow;
     - USTC exploring various approaches: 1. try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 2. rewrite bouncer/divider under current SmartNic constraints; 
-
+1. Deployment documentation updates;
+ 
 ## 07/01/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
     - [ ] Mada will give us a doc of use-cases. We need to follow up with them about doc.
@@ -25,6 +26,7 @@
     - Suggested clean-install. Followup on slack.
 1. Refactoring bouncer/divider code status:
     - Needs further investigation.
+
 
 ## 06/23/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
