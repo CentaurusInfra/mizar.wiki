@@ -16,7 +16,9 @@
     - No progress this week due to final. will continue next week.
 1. Refactoring bouncer/divider code status:
     - FW investigating new XDP feature(support multiple XDP programs in one interface); build an environment with bouncer/divider flow;
-    - USTC exploring various approaches: 1. try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 2. rewrite bouncer/divider under current SmartNic constraints; 
+    - USTC exploring various approaches: 
+      * try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 
+      * rewrite bouncer/divider under current SmartNic constraints; 
 1. Deployment documentation updates;
  
 ## 07/01/2021
