@@ -15,7 +15,7 @@
 1. USTC got firmware from Netronome and ran into issues installing it.
     - Suggested clean-install. Followup on slack.
 1. Refactoring bouncer/divider code status:
-    - No updates. Action items not clear. Ownership not clear.
+    - Needs further investigation.
 
 ## 06/23/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
