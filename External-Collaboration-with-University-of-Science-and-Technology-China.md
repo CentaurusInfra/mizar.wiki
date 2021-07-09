@@ -19,7 +19,7 @@
     - USTC exploring various approaches: 
       * try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 
       * rewrite bouncer/divider under current SmartNic constraints; 
-1. Deployment documentation updates;
+1. Deployment documentation updates[FW];
  
 ## 07/01/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
