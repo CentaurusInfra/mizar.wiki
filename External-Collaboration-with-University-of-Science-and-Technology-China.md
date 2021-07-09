@@ -15,11 +15,12 @@
 1. USTC got firmware from Netronome and ran into issues installing it.
     - No progress this week due to final. will continue next week.
 1. Refactoring bouncer/divider code status:
-    - FW investigating new XDP feature(support multiple XDP programs in one interface); build an environment with bouncer/divider flow;
+    - FW investigating new XDP feature(support multiple XDP programs in one interface); create environment which utilizes bouncer/divider;
     - USTC exploring various approaches: 
       * try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 
-      * rewrite bouncer/divider under current SmartNic constraints; 
-1. Deployment documentation updates[FW];
+      * rewrite bouncer/divider under current SmartNic constraints;
+      * refactoring existing code;
+1. [FW]Deployment documentation updates;
  
 ## 07/01/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
