@@ -9,6 +9,15 @@
 
 # Meeting Notes
 
+## 07/08/2021
+1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
+    - Mada is writing doc for this, he'll sync up with us next week.
+1. USTC got firmware from Netronome and ran into issues installing it.
+    - No progress this week due to final. will continue next week.
+1. Refactoring bouncer/divider code status:
+    - FW investigating new XDP feature(support multiple XDP programs in one interface);
+    - USTC exploring various approaches: 1. try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 2. rewrite bouncer/divider under current SmartNic constraints; 
+
 ## 07/01/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
     - [ ] Mada will give us a doc of use-cases. We need to follow up with them about doc.
