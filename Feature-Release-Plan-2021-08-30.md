@@ -84,6 +84,20 @@
 
 # Scrum meeting notes
 
+## 07/12/2021
+Vinay:
+  - Figured out the CLI issue and testing code with key (source addr).
+  - ETA tomorrow.
+
+Hong:
+  - Implementing CNI and addressing challenges / issues hit.
+  - GRPC communication is working.
+  - Should be nearing code-complete in a week or so.
+
+Wei:
+  - Performance measurement plan work in progress.
+    - Need plan to get metrics for provisioning speed.
+  
 
 ## 06/24/2021
 Vinay:
