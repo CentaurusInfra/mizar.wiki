@@ -36,16 +36,13 @@
       - 90% complete on CI framework
       - ??% on tests
 
-1. **Performance Metrics and Comparison** (scoping for 8/30)
+1. **Performance Metrics and Comparison**
     - **Owner: Wei**
-    - **Summary: Data-plane perf comparison, control-plane perf numbers**
-      - Throughput performance comparison (data-plane) - use dedicated VMs?
-        - Mizar vs Cilium
-        - Mizar vs OVN-K8s/OVS - we have this, but we may need to get numbers in dedicated VMs 
-      - Scalability performance comparison (control-plane)
-        - Numbers for Mizar - measure different perf metrics (scope TBD)
+    - **Summary: Performance benchmark and analysis **
+      - Primarily focus on small-scale tests on throughput, latency, etc in this phase;
+      - Analysis results, find issues; 
     - **Status:**
-      - 5% complete
+      - 10% complete
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
