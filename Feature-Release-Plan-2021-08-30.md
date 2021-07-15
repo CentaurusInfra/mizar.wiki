@@ -81,6 +81,22 @@
 
 # Scrum meeting notes
 
+## 07/15/2021
+Vinay:
+  - Sent out PR for CLI based config of egress-bandwidth-limit.
+    - Stuck at not being able to successfully bpf_map_lookup_elem. Tried various things.
+    - Team: Please review PR to see if I missed something.
+  - Design doc nearly complete. Hope to finish it by EOD.
+
+Wei:
+  - Multiple XDP program on the same NIC works, need kernel 5.10+ and Ubuntu 21.04.
+  - Dunant is getting machines ready. ETA unknown.
+  - Out next Monday.
+
+Hong Chang:
+  - CNI code .. go version of moving veth pair into network namespace for the pod.
+
+
 ## 07/12/2021
 Vinay:
   - Figured out the CLI issue and testing code with key (source addr).
@@ -95,7 +111,6 @@ Wei:
   - Performance measurement plan work in progress.
     - Need plan to get metrics for provisioning speed.
   
-
 ## 06/24/2021
 Vinay:
   - Finishing up b/w QoS configuration, hitting issues in CLI.
