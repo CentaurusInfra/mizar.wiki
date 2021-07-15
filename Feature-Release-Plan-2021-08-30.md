@@ -38,7 +38,7 @@
 
 1. **Performance Metrics and Comparison**
     - **Owner: Wei**
-    - **Summary: Performance benchmark and analysis **
+    - **Summary: Performance benchmark and analysis**
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase;
       - Analysis results, find issues; 
     - **Status:**
