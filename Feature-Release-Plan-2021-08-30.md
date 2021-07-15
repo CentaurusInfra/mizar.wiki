@@ -40,7 +40,7 @@
     - **Owner: Wei**
     - **Summary: Performance benchmark and analysis**
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase
-      - Analysis results, find issues
+      - Analysis results to find potential issues we need to improve
     - **Status:**
       - 10% complete
 
