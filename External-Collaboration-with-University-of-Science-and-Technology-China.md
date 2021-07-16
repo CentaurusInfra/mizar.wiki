@@ -14,7 +14,7 @@
     - will continue exploring its usability.
 1. Refactoring bouncer/divider code:
     - FW verified latest XDP feature(support multiple XDP programs in one interface) on Ubuntu 21.04(5.11.0);
-      * will continue exploring its capability to see if it meets our needs
+      * will continue exploring its capability
     - USTC continue exploring various approaches: 
       * try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 
       * rewrite bouncer/divider under current SmartNic constraints;
