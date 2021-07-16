@@ -9,6 +9,18 @@
 
 # Meeting Notes
 
+## 07/15/2021
+1. USTC got Netronome custom firmware up and running.
+    - will continue exploring its usability.
+1. Refactoring bouncer/divider code:
+    - FW verified latest XDP feature(support multiple XDP programs in one interface) on Ubuntu 21.04(5.11.0);
+      * will continue exploring its capability to see if it meets our needs
+    - USTC continue exploring various approaches: 
+      * try create an environment which utilizes bouncer/divider and verify the traffic flows as expected; 
+      * rewrite bouncer/divider under current SmartNic constraints;
+      * refactoring existing code;
+1. Group discussion for various multi cluster use case scenario(HQ, Edge and Mizar).
+
 ## 07/08/2021
 1. HQ discussion about multi-level QoS. It would be helpful to have a 1-pager doc of use cases.
     - Mada is writing doc for this, he'll sync up with us next week.
