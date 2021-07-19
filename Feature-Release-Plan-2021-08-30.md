@@ -81,6 +81,20 @@
 
 # Scrum meeting notes
 
+## 07/19/2021
+Vinay:
+  - PR and design doc out for review.
+  - Worked on deploying Arktos in AWS to unblock C2C effort.
+   - After working around the kubeadm regression, hit another regression.
+   - Aborting the work. We will ask them to GCE.
+
+Hong Chang:
+  -  CNI code is almost done.
+   - Manual testing is next.
+
+Phu:
+  - Welcome back :)
+
 ## 07/15/2021
 Vinay:
   - Sent out PR for CLI based config of egress-bandwidth-limit.
