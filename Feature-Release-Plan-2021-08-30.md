@@ -95,6 +95,9 @@ Hong Chang:
 Phu:
   - Welcome back :)
 
+Wei:
+  - Out of office 07/19.
+
 ## 07/15/2021
 Vinay:
   - Sent out PR for CLI based config of egress-bandwidth-limit.
