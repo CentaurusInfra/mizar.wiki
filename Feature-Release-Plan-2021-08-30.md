@@ -9,20 +9,22 @@
     - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
-      - 20% complete
+      - 40% complete
 
 1. **KubeEdge feature requirements**
     - **Owner: Phu**
     - **Summary: Assign pods to VPCs**
     - **Status:**
-      - Clarifying requirements.
-      - 0% complete
+      - Received requirements from Peng Du & team.
+      - Working on design doc
+      - 5% complete
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
     - **Summary: Mizar CNI is written in py, need to rewrite in go**
     - **Status:**
-      - 10% complete
+      - Coding nearly complete. Testing in progress.
+      - 60% complete
 
 1. **Automated tests & CI**
     - **Owner: Phu(lead) + everyone**
@@ -42,7 +44,7 @@
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase
       - Analysis results to find potential issues we need to improve
     - **Status:**
-      - 10% complete
+      - 20% complete
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
