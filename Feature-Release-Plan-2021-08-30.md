@@ -83,6 +83,24 @@
 
 # Scrum meeting notes
 
+## 07/22/2021
+
+Hong Chang:
+  - CNI code-complete. Manual testing done.
+  - Fixing issues with go build process, need Makefile updates to get required go packages.
+
+Phu:
+  - Design doc in progress. ETA next Monday.
+  - PR for CI issue.
+
+Wei:
+  - Perf test environment setup done.
+  - Starting basic testing tomorrow.
+
+Vinay:
+  - PR out for review. Design doc out for review. Presenting to HQ today.
+
+
 ## 07/19/2021
 Vinay:
   - PR and design doc out for review.
