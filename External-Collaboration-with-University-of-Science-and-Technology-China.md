@@ -9,6 +9,15 @@
 
 # Meeting Notes
 
+## 07/22/2021
+1. USTC kubeadmin cluster install success;
+1. USTC looked into master thesis on XDP/container perf test and presented report, will continue looking at DPDK and other tests, suggested to look at VPP as well;
+1. USTC testing on various eBPF functions for offloading on SmartNIC;
+     - "random" crashes, FW suggested to locate the minimal working set and locate the root causes;
+     - FW recommend to pay attention to extra constraints for writing offloading code;   
+1. USTC continue testing multiple XDP program on single interface for offload mode;
+1. FW expects to present QoS enhancement design next week;
+
 ## 07/15/2021
 1. USTC got Netronome custom firmware up and running.
     - will continue exploring its usability.
