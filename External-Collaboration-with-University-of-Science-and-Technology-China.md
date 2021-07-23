@@ -16,7 +16,7 @@
      - "random" crashes, FW suggested to locate the minimal working set and locate the root causes;
      - FW recommend to pay attention to extra constraints for writing offloading code;   
 1. USTC continue testing multiple XDP program on single interface for offload mode;
-1. FW expects to present QoS enhancement design next week;
+1. FW expects to present QoS enhancement design next week.
 
 ## 07/15/2021
 1. USTC got Netronome custom firmware up and running.
