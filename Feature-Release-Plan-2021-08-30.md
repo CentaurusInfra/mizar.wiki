@@ -83,6 +83,22 @@
 
 # Scrum meeting notes
 
+## 07/26/2021
+
+Hong Chang:
+  -  CI/CD is passing now. Adding tests.
+
+Phu:
+  - Design doc nearly done. We will share with PDu team when reviewed and ready.
+
+Vinay:
+  - Design doc and PR out. Awaiting review.
+  - Working on adding tests and bandwidth control.
+
+Wei:
+  - Setting up test environment.
+  
+
 ## 07/22/2021
 
 Hong Chang:
