@@ -9,7 +9,7 @@
     - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
-      - 40% complete
+      - 50% complete
 
 1. **KubeEdge feature requirements**
     - **Owner: Phu**
