@@ -83,6 +83,25 @@
 
 # Scrum meeting notes
 
+## 07/29/2021
+
+Hong Chang:
+  - CNI work nearly done. Adding tests.
+  - Refactored CNI code to make it easier for test. 
+  - PR ETA mid-next week.
+
+Phu:
+  - Design doc out for review.
+  - Getting head-start on implementation.
+
+Wei:
+  - Working on getting Cilium perf-framework and tests running.
+    - Going well so far. Might hit issues with mizar.
+
+Vinay:
+  - Working on implementing basic statistics to compute high-pri b/w usage.
+    - Hitting issues loading trn-agent-xdp after adding map lookup.
+
 ## 07/26/2021
 
 Hong Chang:
