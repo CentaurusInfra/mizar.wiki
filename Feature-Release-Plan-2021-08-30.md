@@ -83,6 +83,22 @@
 
 # Scrum meeting notes
 
+## 08/02/2021
+- Hong Chang:
+  - Unit tests in progress. ETA for PR Thursday.
+
+- Phu:
+  - Design doc reviewed and nearly complete.
+  - In parallel, working on implementation.
+
+- Wei:
+  - Starting to get Mizar working on Cilium way of perf-testing.
+
+- Vinay:
+  - Still stuck on getting tran_agent XDP program with stats map lookup/write code, it fails to load.
+    - Need ideas on how to debug this.
+
+
 ## 07/29/2021
 
 Hong Chang:
