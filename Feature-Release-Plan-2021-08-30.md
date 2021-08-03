@@ -44,7 +44,7 @@
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase
       - Analysis results to find potential issues we need to improve
     - **Status:**
-      - 30% complete
+      - 40% complete
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
