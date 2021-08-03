@@ -9,7 +9,7 @@
     - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
-      - 50% complete
+      - 55% complete
 
 1. **KubeEdge feature requirements**
     - **Owner: Phu**
@@ -17,7 +17,7 @@
     - **Status:**
       - Received requirements from Peng Du & team.
       - Working on design doc
-      - 5% complete
+      - 40% complete
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
