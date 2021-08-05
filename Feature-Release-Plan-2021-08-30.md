@@ -84,6 +84,27 @@
 # Scrum meeting notes
 
 ## 08/02/2021
+
+Next release moved to 09/30.
+
+- Vinay:
+  - Separate program to lookup the stats map and update it with sync_fetch_add works.
+    - Working on tail_call of this program - hope this works.
+
+- Phu:
+  - Design doc done. Ready for merge.
+  - Working on implementation. Sometime before 9/30.
+
+- Hong Chang:
+  - PR ready for review.
+  - [ ] I'll review it tomorrow.
+
+- Wei:
+  - Mizar with Cilium infra.
+  - Working on fixing the eth0 name dependency issue.
+
+
+## 08/02/2021
 - Hong Chang:
   - Unit tests in progress. ETA for PR Thursday.
 
