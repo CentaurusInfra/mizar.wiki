@@ -9,6 +9,9 @@
 
 # Meeting Notes
 
+## 07/29/2021
+Canceled due to USTC busy on paper submission.
+
 ## 07/22/2021
 1. USTC kubeadmin cluster install success;
 1. USTC looked into master thesis on XDP/container perf test and presented report, will continue looking at DPDK and other tests, suggested to look at VPP as well;
