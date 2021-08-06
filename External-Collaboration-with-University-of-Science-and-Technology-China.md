@@ -10,14 +10,14 @@
 # Meeting Notes
 
 ## 08/05/2021
-1. [USTC] SmartNic firmware test "random" crashes issue solved.
+1. USTC's SmartNic firmware test "random" crashes issue solved.
      - caused by software version incompatibility in the system.
-1. [USTC] tested multiple XDP program on single nic.
+1. USTC tested multiple XDP program on single nic.
      - xdpgeneric mode works, hw(offload) mode fails so far.
      - [USTC] will continue investigating for root cause.
 1. customized firmware ebpf_map_update usage limitation discussion.
     - [USTC/FW] will continue to discuss on slack with more details.
-1. [USTC] bouncer/divider code deep dive.
+1. USTC continues bouncer/divider code deep dive.
     - [USTC] will collect questions for further discussion.
 1. Discussed about future work items.
     - [USTC/FW] will collect more detailed items for further discussion.
