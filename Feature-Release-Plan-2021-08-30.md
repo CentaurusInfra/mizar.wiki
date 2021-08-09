@@ -83,7 +83,26 @@
 
 # Scrum meeting notes
 
-## 08/02/2021
+## 08/09/2021
+
+- Vinay:
+  - Separate program to lookup the stats map and update it with sync_fetch_add works.
+    - Tail-call works.
+    - Working on passing action through xdp_md. If it works, PR by EOD tomorrow.
+
+- Phu:
+  - Implementation of kubeedge requirements done.
+  - PR by next Monday.
+
+- Hong Chang:
+  - PR out for review.
+  - Will look into service-name XDP regression/issue in Mizar (Issue https://github.com/CentaurusInfra/mizar/issues/506 )
+
+- Wei:
+  - Working on getting Mizar running with v1.22
+  - Should get Mizar running by next Monday.
+
+## 08/05/2021
 
 Next release moved to 09/30.
 
