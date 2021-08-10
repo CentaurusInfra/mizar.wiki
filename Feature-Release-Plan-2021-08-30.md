@@ -17,14 +17,14 @@
     - **Status:**
       - Received requirements from Peng Du & team.
       - Working on design doc
-      - 40% complete
+      - 70% complete
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
     - **Summary: Mizar CNI is written in py, need to rewrite in go**
     - **Status:**
       - Coding nearly complete. Testing in progress.
-      - 60% complete
+      - 70% complete
 
 1. **Automated tests & CI**
     - **Owner: Phu(lead) + everyone**
