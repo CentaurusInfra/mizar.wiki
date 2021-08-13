@@ -22,7 +22,7 @@
        * USTC will continue with POC tryout and potentially have some result next week.
     - Have some questions in code deep dive
         * posted on slack channel.
-1. Discussed future potential R&D options.
+1. Discussed potential R&D options.
 
 ## 08/05/2021
 1. USTC's SmartNic firmware test "random" crashes issue solved.
