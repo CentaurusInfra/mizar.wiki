@@ -8,6 +8,21 @@
 ***
 
 # Meeting Notes
+## 08/12/2021
+1. USTC tested multiple XDP program on single nic.
+     - verified multiple XDP program on "hw" mode not supported in 5.11 kernel.
+1. Discussed various follow up options.
+     - refactoring existing logic(item 4).
+     - check open source nic-firmware.
+     - try out multiple xdp programs in different mode(just to verify). 
+1. customized firmware ebpf_map_update usage limitation discussion.
+    - confirmed it works as expected, last week's failure was due to other code logic issue.
+1. USTC continues HW offloading related code deep dive.
+    - Discussed the refactoring proposal USTC presented
+       * USTC will continue with POC tryout and potentially have some result next week.
+    - Have some questions in code deep dive
+        * posted on slack channel.
+1. Discussed future potential R&D options.
 
 ## 08/05/2021
 1. USTC's SmartNic firmware test "random" crashes issue solved.
