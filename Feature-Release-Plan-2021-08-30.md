@@ -86,6 +86,25 @@
 ## 08/09/2021
 
 - Vinay:
+  - PR is out for review.
+  - Doing code reviews for C2C and Hong's changes.
+  - Starting code changes for monitor and configure low-priority b/w.
+
+- Hong Chang:
+  - Blocked by issue building daemon docker image.
+  - Working on service XDP regression.
+
+- Phu:
+  - Working on testing the kubeedge requirement changes.
+
+- Wei:
+  - Mizar works on 20.04 in AWS.
+  - Working on 21.04.
+
+
+## 08/09/2021
+
+- Vinay:
   - Separate program to lookup the stats map and update it with sync_fetch_add works.
     - Tail-call works.
     - Working on passing action through xdp_md. If it works, PR by EOD tomorrow.
