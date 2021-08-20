@@ -8,6 +8,17 @@
 ***
 
 # Meeting Notes
+## 08/19/2021
+1. USTC test various combinations about loading multiple XDP programs in one interface.
+1. USTC presented refactoring approach for HW offloading.
+      - USTC did needed POC function tests last week and verified this approach is potentially applicable;
+      - discussed the limitation of customized firmware about ebpf map update and how we could deal with it;
+         * USTC will test and verify atomic update function and performance;
+         * FW will investigate existing logic about per packet map update;
+         * FW suggested USTC checking on open source nic-firmware;
+1. Discussed about tail call related questions raised in slack channel.
+1. Had discussion about related potential research areas.
+
 ## 08/12/2021
 1. USTC tested multiple XDP program on single nic.
      - verified multiple XDP program on "hw" mode not supported in 5.11 kernel.
