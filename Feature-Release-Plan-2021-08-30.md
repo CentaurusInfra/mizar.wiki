@@ -83,7 +83,22 @@
 
 # Scrum meeting notes
 
-## 08/09/2021
+## 08/23/2021
+
+- Vinay:
+  - PR is in review.
+  - Doing code reviews for C2C and Hong's changes.
+  - Monitor changes and tests by Wednesday.
+  - On vacation 08/27 to 09/05.
+
+- Phu:
+  - PR out for review.
+  - Reviewing other PRs.
+
+- Hong Chang:
+  - 
+
+## 08/20/2021
 
 - Vinay:
   - PR is out for review.
