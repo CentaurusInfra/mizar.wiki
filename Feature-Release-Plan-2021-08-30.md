@@ -68,7 +68,7 @@
     - **Owner: Vinay + Click2Cloud**
     - **Summary: Get Mizar working with Arktos (including network policy).**
     - **Status:**
-      - 10% complete (looking optimistic)
+      - 20% complete (looking optimistic)
 
 ---
 
