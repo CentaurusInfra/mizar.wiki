@@ -16,15 +16,15 @@
     - **Summary: Assign pods to VPCs**
     - **Status:**
       - Received requirements from Peng Du & team.
-      - Most of the coding done, working on tests.
-      - 80% complete
+      - PR out for review.
+      - 85% complete (green)
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
     - **Summary: Mizar CNI is written in py, need to rewrite in go**
     - **Status:**
       - Coding nearly complete, testing complete. PR out for review, blocked on lack of reviewer bandwidth.
-      - 80% complete
+      - 80% complete (green)
 
 1. **Automated tests & CI**
     - **Owner: Phu(lead) + everyone**
@@ -44,7 +44,7 @@
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase.
       - Analysis results to find potential issues we need to improve.
     - **Status:**
-      - 60% complete
+      - 65% complete (green)
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
