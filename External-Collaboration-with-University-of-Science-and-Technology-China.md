@@ -13,6 +13,7 @@
      - works in xdpgeneric.
      - works in xdpdrv for Interl NIC(igb driver but in kernel 5.11).
      - not working in xdpdrv for Netronome NIC.
+         * confirms what FW verified before.
 1. USTC continues deep diving in hw offloading code refactoring.
      - discussed current status and issues.
      - discussed current Mizar status.
