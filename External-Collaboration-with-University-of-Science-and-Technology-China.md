@@ -16,7 +16,8 @@
          * confirms what FW verified before.
 1. USTC continues deep diving in hw offloading code refactoring.
      - discussed current status and issues.
-     - discussed current Mizar status.
+        * aiming to get POC refactoring e2e working first, then analyzing and optimizing.
+     - discussed current Mizar status in related area.
         * FW to further confirm existing Mizar limitation.
 1. Discussed various issues in k8s, etc., will recheck next week.
 1. Misc.
