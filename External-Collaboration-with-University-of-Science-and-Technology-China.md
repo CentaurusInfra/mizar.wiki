@@ -8,6 +8,20 @@
 ***
 
 # Meeting Notes
+## 08/26/2021
+1. USTC tried out XDP_REDIRECT in various scenarios.
+     - works in xdpgeneric.
+     - works in xdpdrv for Interl NIC(igb driver but in kernel 5.11).
+     - not working in xdpdrv for Netronome NIC.
+1. USTC continues deep diving in hw offloading code refactoring.
+     - discussed current status and issues.
+     - discussed current Mizar status.
+        * FW to further confirm existing Mizar limitation.
+1. Discussed various issues in k8s, etc., will recheck next week.
+1. Misc.
+     - FW listed eBPF summit 2021 video. 
+     - FW suggested check on various topics mentioned previously, including open source firmware, other research area besides hw offloading.
+  
 ## 08/19/2021
 1. USTC test various combinations about loading multiple XDP programs in one interface.
 1. USTC presented refactoring approach for HW offloading.
