@@ -21,6 +21,7 @@
         * FW to further confirm existing Mizar limitation.
 1. Discussed various issues in k8s, etc., will recheck next week.
 1. Misc.
+     - FW confirms per packet map update was recently added for statistic related logic;
      - FW listed eBPF summit 2021 video. 
      - FW suggested check on various topics mentioned previously, including open source firmware, other research area besides hw offloading.
   
