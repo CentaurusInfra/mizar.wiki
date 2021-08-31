@@ -16,17 +16,28 @@
     - **Summary: Assign pods to VPCs**
     - **Status:**
       - Received requirements from Peng Du & team.
-      - PR out for review.
-      - 85% complete (green)
+      - PR Merged.
+      - 100% complete (green)
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
     - **Summary: Mizar CNI is written in py, need to rewrite in go**
     - **Status:**
       - Coding nearly complete, testing complete. PR out for review, blocked on lack of reviewer bandwidth.
-      - 80% complete (green)
+      - Added improvement for building docker containers.
+      - 90% complete (green)
 
-1. **Automated tests & CI**
+1. **Mizar Service Regression Fix**
+    - **Owner: Hong Chang**
+    - Summary: Mizar scaled endpoint regression. Not working as of today.
+    - **Status:**
+      - Kubernetes Service and CoreDNS are running.
+      - Scaled endpoint functional test not passing.
+        - Instability with UDP test.
+      - 50% complete
+
+
+1. **Automated tests & CI & Stability**
     - **Owner: Phu(lead) + everyone**
     - **Summary: Framework + automated E2E tests**
       - Add framework to run E2E tests locally and in CI
@@ -44,7 +55,8 @@
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase.
       - Analysis results to find potential issues we need to improve.
     - **Status:**
-      - 65% complete (green)
+      - Get non-debug binaries working.
+      - 70% complete (green)
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
@@ -63,12 +75,14 @@
     - **Owner: Wei(lead) + USTC**
     - **Summary: Offload bouncer/divider**
     - **Status:**
+    - USTC continue to refactor code for hardware offload.
 
 1. **Mizar - Arktos integration** (ongoing, not 8/30)
     - **Owner: Vinay + Click2Cloud**
     - **Summary: Get Mizar working with Arktos (including network policy).**
     - **Status:**
       - 20% complete (looking optimistic)
+      - PR out for kernel update script
 
 ---
 
