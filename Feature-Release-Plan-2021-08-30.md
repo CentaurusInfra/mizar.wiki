@@ -18,6 +18,7 @@
       - Received requirements from Peng Du & team.
       - PR Merged.
       - 100% complete (green)
+      - Working on bug-fixes.
 
 1. **Mizar CNI in golang**
     - **Owner: Hong Chang**
@@ -32,10 +33,10 @@
     - Summary: Mizar scaled endpoint regression. Not working as of today.
     - **Status:**
       - Kubernetes Service and CoreDNS are running.
+      - PR merged in.
       - Scaled endpoint functional test not passing.
         - Instability with UDP test.
-      - 50% complete
-
+      - 80% complete
 
 1. **Automated tests & CI & Stability**
     - **Owner: Phu(lead) + everyone**
