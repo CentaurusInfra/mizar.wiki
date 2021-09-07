@@ -8,6 +8,16 @@
 ***
 
 # Meeting Notes
+## 09/02/2021
+1. USTC continues work on Mizar offloading related code refactoring.
+     - discussed current status and issues.
+     - USTC push to have POC soon. 
+1. USTC did firmware atomic write performance test with ping traffic.
+     - FW suggested to use netperf, iperf as well.
+1. Discussed various topics following studies of recent conference(e.g. eBPF summit) talks.
+     - FW suggested deep dive into several interested talks/areas.
+1. FW suggested USTC to document the detailed tryout steps and findings in various experiments.
+
 ## 08/26/2021
 1. USTC tried out XDP_REDIRECT in various scenarios.
      - works in xdpgeneric.
