@@ -56,7 +56,7 @@
       - Primarily focus on small-scale tests on throughput, latency, etc in this phase.
       - Analysis results to find potential issues we need to improve.
     - **Status:**
-      - Get non-debug binaries working.
+      - Get non-debug binaries working on Ubuntu 20.04.
       - 70% complete (green)
 
 1. **Stability and optimization goals** (Stretch)
