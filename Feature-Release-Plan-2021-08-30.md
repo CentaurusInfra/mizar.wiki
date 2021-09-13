@@ -98,6 +98,26 @@
 
 # Scrum meeting notes
 
+## 09/13/2021
+
+- Vinay:
+  - PR is in review, fixing CI and tests still pending.
+  - Working on implementing multiple levels priorities and classes.
+
+- Phu:
+  - Validation of network creation for P.Du's feature.
+  - No known issues blocking edge team as of now.
+
+- Hong Chang:
+  - Last bit of review changes to golang CNI PR
+  - Continue investigation of flakiness in service 
+
+- Wei:
+  - Perf numbers comparing us vs Cilium
+  - PR for benchmark=true. ETA this week.
+
+
+
 ## 08/23/2021
 
 - Vinay:
