@@ -26,7 +26,7 @@
     - **Status:**
       - Coding nearly complete, testing complete. PR out for review, blocked on lack of reviewer bandwidth.
       - Added improvement for building docker containers.
-      - 90% complete (green)
+      - 100% complete (green)
 
 1. **Mizar Service Regression Fix**
     - **Owner: Hong Chang**
