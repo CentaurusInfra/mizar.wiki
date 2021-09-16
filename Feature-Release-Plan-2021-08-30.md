@@ -99,6 +99,23 @@
 # Scrum meeting notes
 
 ## 09/13/2021
+- Vinay:
+  - Working on implementing multiple levels of priority, investigating why tc setup is not working.
+
+- Phu:
+  - Working on network creation validation check.
+  - PengDu hitting issue with adding new node (regular k8s)
+
+- Hong:
+  - Regression in bootstrap script. PR fixing it ETA Friday.
+  - Possibly missed checksum recalculation. Investigating.. regression is higher priority.
+
+- Wei:
+  - Investigate checksum issue with Hong.
+  - File issue for pod delete re-create ping not working problem (possible cleanup bug)
+
+
+## 09/13/2021
 
 - Vinay:
   - PR is in review, fixing CI and tests still pending.
