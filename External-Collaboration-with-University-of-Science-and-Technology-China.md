@@ -8,6 +8,10 @@
 ***
 
 # Meeting Notes
+
+## 09/09/2021
+Canceled due to USTC taking one week's summer break.
+
 ## 09/02/2021
 1. USTC continues work on Mizar offloading related code refactoring.
      - discussed current status and issues.
