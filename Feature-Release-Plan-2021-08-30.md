@@ -98,7 +98,20 @@
 
 # Scrum meeting notes
 
-## 09/13/2021
+## 09/20/2021
+- Vinay:
+  - PR implementing multiple levels of priority submitted. Working on the last piece of puzzle - tc prio.
+  - Need to add tests and fix currently broken tests.
+
+- Hong Chang:
+  - Bootstrap regression fixed and merged.
+  - Working on checksum issue, not much progress debugging.
+
+- Wei:
+  - Investigating TCP tx checksum failure in on-prem systems (works on AWS) (different issue from Hong's problem)
+
+
+## 09/16/2021
 - Vinay:
   - Working on implementing multiple levels of priority, investigating why tc setup is not working.
 
