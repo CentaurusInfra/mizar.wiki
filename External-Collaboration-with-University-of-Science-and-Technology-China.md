@@ -9,6 +9,15 @@
 
 # Meeting Notes
 
+## 09/16/2021
+1. Had discussion about the latest USTC Mizar offloading refactoring progress.
+     - discussed current status and issue.
+     - FW suggested to put end-to-end POC as higher priority along with optimization.
+     - USTC come with detailed POC plan.
+1. Discussed several latest Sigcomm papers USTC read through.
+     - USTC looked to see if there's something that could be applied to the project.
+     - FW suggested to look into open source code related to these papers.
+
 ## 09/09/2021
 Canceled due to USTC taking one week's summer break.
 
