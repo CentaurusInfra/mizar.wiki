@@ -9,7 +9,7 @@
     - **Status:**
       - Requirements mostly clear.
       - Working on finishing up vary basic monitoring + dynamic adjustment.
-      - 70% complete (yellow)
+      - 80% complete (lime-yellow)
 
 1. **CentaurusEdge feature requirements**
     - **Owner: Phu**
