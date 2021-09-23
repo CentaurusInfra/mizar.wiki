@@ -13,7 +13,7 @@
 1. Had discussion about the latest USTC Mizar offloading refactoring progress.
      - discussed current status and issue.
      - FW suggested to put end-to-end POC as higher priority along with optimization.
-     - USTC come with detailed POC plan.
+     - USTC come with a POC plan.
 1. Discussed several latest Sigcomm papers USTC read through.
      - USTC looked to see if there's something that could be applied to the project.
      - FW suggested to look into open source code related to these papers.
