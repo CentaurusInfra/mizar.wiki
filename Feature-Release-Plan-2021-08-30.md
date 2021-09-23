@@ -98,6 +98,21 @@
 
 # Scrum meeting notes
 
+## 09/23/2021
+- Vinay:
+  - Still looking to get tc prio working correctly.
+
+- Phu:
+  - Helping me with the unit tests and switch configuration.
+
+- Hong Chang:
+  - Working on intermittent checksum failure issue.
+    - We have a suboptimal solution. Looking for the right fix.
+
+- Wei:
+  - Running the benchmark tests to get numbers.
+
+
 ## 09/20/2021
 - Vinay:
   - PR implementing multiple levels of priority submitted. Working on the last piece of puzzle - tc prio.
