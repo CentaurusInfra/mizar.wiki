@@ -9,6 +9,16 @@
 
 # Meeting Notes
 
+## 09/23/2021
+1. Had discussion about USTC Mizar offloading "new" approach and POC plan.
+     - discussed "new" approach: 
+         * "rewrite/reconstruct" offload/non-offload logic for similar functionality instead of direct "refactoring" existing code.
+     - discussed current POC plan and progress.
+1. Had discussion about XDP related research.
+     - USTC explored latest XDP research papers.
+     - Discussed XDP challenges, limitations and research ideas.
+     - Will continue discussion.
+
 ## 09/16/2021
 1. Had discussion about the latest USTC Mizar offloading refactoring progress.
      - discussed current status and issue.
