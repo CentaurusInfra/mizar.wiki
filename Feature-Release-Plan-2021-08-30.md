@@ -99,6 +99,22 @@
 # Scrum meeting notes
 
 ## 09/23/2021
+
+- Vinay:
+  - Multi-level QoS is working just not working the way I was expecting it to.
+  - Will generate PR by EOD tomorrow.
+
+- Hong Chang:
+  - Using existing test code to debug the checksum issue using just containers.
+  - Cannot make 9/30 release.
+
+- Wei:
+  - PR for benchmark=true merged.
+  - PR for eth0 ready tomorrow.
+  - Will have some early perf numbers for review by tomorrow.
+
+
+## 09/23/2021
 - Vinay:
   - Still looking to get tc prio working correctly.
 
