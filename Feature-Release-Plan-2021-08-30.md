@@ -8,8 +8,10 @@
       - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
     - **Status:**
       - Requirements mostly clear.
-      - Working on finishing up vary basic monitoring + dynamic adjustment.
-      - 80% complete (lime-yellow)
+      - Working on finishing up vary basic monitoring + dynamic adjustment. Done.
+      - Finishing up bare-minimum unit tests.
+      - Investigate checksum issue
+      - 85% complete (lime-yellow)
 
 1. **CentaurusEdge feature requirements**
     - **Owner: Phu**
