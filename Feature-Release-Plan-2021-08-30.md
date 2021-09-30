@@ -100,7 +100,22 @@
 
 # Scrum meeting notes
 
-## 09/23/2021
+## 09/30/2021
+
+- Vinay:
+  - Multi-level QoS PR checked in.
+  - Will start looking into checksum failure issue. (9/30 release blocker)
+  - Validate switch support for QoS (not 9/30 release blocker)
+
+- Hong Chang:
+  - Investigate bootstrap changing go.mod issue. (9/30 release blocker)
+  - Look into iperf repro of the checksum issue.
+
+- Wei:
+  - Fixing CI test issue in change that removes eth0 dependency.
+
+
+## 09/27/2021
 
 - Vinay:
   - Multi-level QoS is working just not working the way I was expecting it to.
