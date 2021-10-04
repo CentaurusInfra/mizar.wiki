@@ -9,6 +9,16 @@
 
 # Meeting Notes
 
+## 09/30/2021
+1. USTC Mizar offloading status update.
+     - offloading part, discussed limitations we face and code logic inside transit_xdp in question.
+        * will continue deep dive into code logic.
+    - non-offloading part, discussed current approach and status.
+        * FW made several suggestions.
+    - test environment setup status update and discussion
+       * USTC faces predictable naming issue, FW provided current solution.
+1. Had discussion about technology trend in SmartNic.
+
 ## 09/23/2021
 1. Had discussion about USTC Mizar offloading "new" approach and POC plan.
      - discussed "new" approach: 
