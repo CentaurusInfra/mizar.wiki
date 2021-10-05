@@ -1,17 +1,14 @@
 # Goals
 
-1. **Bandwidth QoS monitor & control - enhancements**
+1. **QoS for Pods - multiple traffic classes and priorities **
     - **Owner: Vinay**
     - **Summary: Guarantee network bandwidth for high priority containers**
-      - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits - Vinay
-      - Design and add support for multiple priority levels (TC based for now) (HQ ask) - Vinay.
+      - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits. DONE. - Vinay
+      - Design and add support for multiple priority levels (TC based) (HQ ask). DONE - Vinay.
       - Design and add mechanism to perform granular bandwidth classification and prioritization. - Vinay (stretch)
     - **Status:**
       - Requirements mostly clear.
-      - Working on finishing up vary basic monitoring + dynamic adjustment. Done.
-      - Finishing up bare-minimum unit tests.
-      - Investigate checksum issue
-      - 85% complete (lime-yellow)
+      - 100% complete (green)
 
 1. **CentaurusEdge feature requirements**
     - **Owner: Phu**
