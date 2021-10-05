@@ -56,7 +56,9 @@
       - Analysis results to find potential issues we need to improve.
     - **Status:**
       - Get non-debug binaries working on Ubuntu 20.04.
-      - 80% complete (green)
+      - Had first set of benchmarking numbers based on existing hardware and code base.
+      - Plan to test on new nics with latest code and bug fixes.
+      - 100% complete (green)
 
 1. **Stability and optimization goals** (Stretch)
     - **Owner: TBD**
