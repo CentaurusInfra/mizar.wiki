@@ -1,6 +1,6 @@
 # Goals
 
-1. **QoS for Pods - multiple traffic classes and priorities **
+1. **QoS for Pods - Multiple traffic classes and priorities**
     - **Owner: Vinay**
     - **Summary: Guarantee network bandwidth for high priority containers**
       - Finish bandwidth use monitoring and dynamic adjustment of low priority pod bandwidth limits. DONE. - Vinay
