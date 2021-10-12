@@ -1,12 +1,20 @@
 # Goals
 
-1. Mizar-Arktos Integration
+1. Mizar-Arktos Integration - Vinay + Phu
+  - Drive scale-up architecture Mizar Arktos integration work from C2C to completion.
+    - This is with arktos-up and GCE kube-up only.
+    - Network policy is stretch goal
+  - Make Mizar work on Arktos in scale-out architecture.
 
+2. Performance - Identify and Fix Performance Bottlenecks/Issues - Hong Chang.
+  - Transition plan:
+    - Document on how to setup and run perf tests along with the data presented last week
+    - Document detailing how to bring up Mizar in ansible setup to get apple-2-apple with Cilium
+    - Fix CI issue in PR https://github.com/CentaurusInfra/mizar/pull/542
+  - Finish data plane performance analysis, identify and fix bottlenecks.
+  - Control plane performance (need a plan). Post 1/30 release.
 
-2. Performance - Identify and Fix Performance Bottlenecks/Issues
+3. Stability - Make Mizar a Production Ready Networking Solution - Hong Change is primary, whole team contributes.
+  - Network policy a stretch goal.
 
-
-3. Stability - Make Mizar a Production Ready Networking Solution
-
-
-4. Mizar supporting Multiple NICs via CNI-Genie?
+4. Mizar supporting Multiple NICs via CNI-Genie? - Hong Chang
