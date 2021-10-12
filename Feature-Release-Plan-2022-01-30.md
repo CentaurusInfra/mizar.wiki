@@ -17,4 +17,5 @@
 3. Stability - Make Mizar a Production Ready Networking Solution - Hong Change is primary, whole team contributes.
     - Network policy a stretch goal.
 
-4. Mizar supporting Multiple NICs via CNI-Genie? - Hong Chang
+4. Mizar supporting Multiple NICs via CNI-Genie? (not a goal) - Hong Chang
+    - Keep CNI genie project active so that it is not archived (minimal effort)
