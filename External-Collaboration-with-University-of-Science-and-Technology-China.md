@@ -9,6 +9,11 @@
 
 # Meeting Notes
 
+## 10/07/2021
+1. USTC Mizar offloading status sync up.
+    - discussed issues USTC had when working with latest Mizar 0.9.
+    - FW suggested USTC to work with local image when trying out their code.
+
 ## 09/30/2021
 1. USTC Mizar offloading status update.
      - offloading part, discussed limitations we face and code logic inside transit_xdp in question.
