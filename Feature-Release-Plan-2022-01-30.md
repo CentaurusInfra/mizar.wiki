@@ -14,7 +14,7 @@
     - Finish data plane performance analysis, identify and fix bottlenecks.
     - Control plane performance (need a plan). Post 1/30 release.
 
-3. Stability - Make Mizar a Production Ready Networking Solution - Hong Change is primary, whole team contributes.
+3. Stability - Make Mizar a Production Ready Networking Solution - Hong Chang is primary, whole team contributes.
     - Network policy a stretch goal.
 
 4. Mizar supporting Multiple NICs via CNI-Genie? (not a goal) - Hong Chang
