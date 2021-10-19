@@ -8,6 +8,14 @@
 ***
 
 # Meeting Notes
+## 10/14/2021
+1. USTC Mizar offloading status sync up.
+    - Discussed USTC hybrid environment(physical + vm) issue USTC had.
+      * FW suggest to use other branch with "eth0" fixes for now.
+      * FW will try hybrid environment locally.
+      * discussed other minor issues.
+    - USTC target to have first PoC in two weeks.
+2. Discussed future collaboration approaches.
 
 ## 10/07/2021
 1. USTC Mizar offloading status sync up.
