@@ -10,7 +10,7 @@
     - Transition plan:
       - Document on how to setup and run perf tests along with the data presented last week
       - Document detailing how to bring up Mizar in ansible setup to get apple-2-apple with Cilium
-      - Fix CI issue in PR https://github.com/CentaurusInfra/mizar/pull/542
+      - Fix CI issue in PR https://github.com/CentaurusInfra/mizar/pull/542 - ETA 10/29.
     - Finish data plane performance analysis, identify and fix bottlenecks.
     - Control plane performance (need a plan). Post 1/30 release.
 
