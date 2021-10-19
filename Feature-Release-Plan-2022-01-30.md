@@ -6,7 +6,7 @@
       - Network policy is stretch goal
     - Make Mizar work on Arktos in scale-out architecture.
 
-2. Performance - Identify and Fix Performance Bottlenecks/Issues - Hong Chang.
+2. Performance - Identify and Fix Performance Bottlenecks/Issues (stretch) - Hong Chang.
     - Transition plan:
       - Document on how to setup and run perf tests along with the data presented last week
       - Document detailing how to bring up Mizar in ansible setup to get apple-2-apple with Cilium
