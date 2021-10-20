@@ -135,3 +135,46 @@ spec:
       port: 7000
       targetPort: 7000
 ```
+
+netpod-single-node.yaml
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: netpod1
+  labels:
+    app: netpod
+spec:
+  restartPolicy: OnFailure
+  terminationGracePeriodSeconds: 10
+  containers:
+  - name: netctr
+    image: mizarnet/testpod
+    ports:
+    - containerPort: 9001
+      protocol: TCP
+    - containerPort: 5001
+      protocol: UDP
+    - containerPort: 7000
+      protocol: TCP
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: netpod2
+  labels:
+    app: netpod
+spec:
+  restartPolicy: OnFailure
+  terminationGracePeriodSeconds: 10
+  containers:
+  - name: netctr
+    image: mizarnet/testpod
+    ports:
+    - containerPort: 9001
+      protocol: TCP
+    - containerPort: 5001
+      protocol: UDP
+    - containerPort: 7000
+      protocol: TCP
+```
