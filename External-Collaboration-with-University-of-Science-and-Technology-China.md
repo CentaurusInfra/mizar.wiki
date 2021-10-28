@@ -8,6 +8,12 @@
 ***
 
 # Meeting Notes
+## 10/21/2021
+1. USTC Mizar offloading status sync up.
+    - discussed current status, had POC with minimal xdp offloading working
+    - discussed follow up roadmap
+2. Mizar QOS feature demo and discussion.
+
 ## 10/14/2021
 1. USTC Mizar offloading status sync up.
     - Discussed USTC hybrid environment(physical + vm) issue USTC had.
