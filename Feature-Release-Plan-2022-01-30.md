@@ -19,3 +19,20 @@
 
 4. Mizar supporting Multiple NICs via CNI-Genie? (not a goal) - Hong Chang
     - Keep CNI genie project active so that it is not archived (minimal effort)
+
+
+***
+
+## 1/30 release stability Issues Progress Tracking
+| Issue Number  | Issue Description                                          | Assignee |   ETA  | Summary Status                          |
+| ------------- | -----------------------------------------------------------|----------|--------|-----------------------------------------|
+| #557          | Mizar CRDs stuck in Init state                             |          |        |                                         |
+| #556          | Mizar takes excessive time to deploy for first time        |          |        |                                         |
+| #552          | Create, delete, again create pod doesn't work              |          |        |                                         |
+| #551          | Mizar doesn't cleanup when mizar yaml is deleted.          |          |        |                                         |
+| #549          | CoreDNS pods issue.                                        |          |        |                                         |
+| #506          | Application pods are not communicating using service name  | H.Chang  |        |                                         |
+| #504          | CoreDNS pods fail to start in Mizar                        |          |        |                                         |
+
+
+***
