@@ -8,6 +8,9 @@
 ***
 
 # Meeting Notes
+## 10/28/2021
+Canceled due to USTC schedule conflict.
+
 ## 10/21/2021
 1. USTC Mizar offloading status sync up.
     - discussed current status, had POC with minimal xdp offloading working
