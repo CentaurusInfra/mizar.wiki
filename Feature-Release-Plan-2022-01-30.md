@@ -26,9 +26,9 @@
 ## 1/30 release stability Issues Progress Tracking
 | Issue Number  | Issue Description                                          | Assignee |   ETA  | Summary Status                          |
 | ------------- | -----------------------------------------------------------|----------|--------|-----------------------------------------|
-| #557          | Mizar CRDs stuck in Init state                             |          |        |                                         |
-| #556          | Mizar takes excessive time to deploy for first time        |          |        |                                         |
-| #552          | Create, delete, again create pod doesn't work              |          |        |                                         |
+| #557          | Mizar CRDs stuck in Init state                             |          |        |      Closed                             |
+| #556          | Mizar takes excessive time to deploy for first time        |          |        |      Closed                             |
+| #552          | Create, delete, again create pod doesn't work              |          |        |      Closed                             |
 | #551          | Mizar doesn't cleanup when mizar yaml is deleted.          |          |        |                                         |
 | #549          | CoreDNS pods issue.                                        |          |        |                                         |
 | #506          | Application pods are not communicating using service name  | H.Chang  |        |                                         |
