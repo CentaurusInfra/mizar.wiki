@@ -10,7 +10,7 @@
 # Meeting Notes
 ## 11/04/2021
 1. USTC Mizar offloading status sync up.
-    - Discussed bpf_set_link_xdp_fd function not working in offload mode in tested examples, USTC suspects this could be a potential road blocker.
+    - Discussed bpf_set_link_xdp_fd function not working in offload mode in tested examples, USTC suspected this could be a potential road blocker.
         * FW and USTC to tackle this and get this solved soon.
     - Discussed the test scenarios to demonstrate the potential benefit.
     - Discussed existing development status and limitation.
