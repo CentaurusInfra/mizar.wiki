@@ -8,12 +8,20 @@
 ***
 
 # Meeting Notes
+## 11/11/2021
+1. USTC Mizar offloading status sync up.
+    - bpf_set_link_xdp_fd issue solved.
+      * it works in offload mode, previous issue was due to lib mismatch.
+    - discussed existing development status and limitation.
+      * options on how we could potentially move more logic from xdp2 to xdp1.
+      * BPF_MAP_TYPE_LPM_TRIE convert options in offloaded xdp code.
+
 ## 11/04/2021
 1. USTC Mizar offloading status sync up.
-    - Discussed bpf_set_link_xdp_fd function not working in offload mode in tested examples, USTC suspected this could be a potential road blocker.
+    - discussed bpf_set_link_xdp_fd function not working in offload mode in tested examples, USTC suspected this could be a potential road blocker.
         * FW and USTC to tackle this and get this solved soon.
-    - Discussed the test scenarios to demonstrate the potential benefit.
-    - Discussed existing development status and limitation.
+    - discussed the test scenarios to demonstrate the potential benefit.
+    - discussed existing development status and limitation.
         * Need to add more functionality into offload xdp code if possible. 
         * Focusing on this effort in the coming weeks.
 
@@ -28,7 +36,7 @@ Canceled due to USTC schedule conflict.
 
 ## 10/14/2021
 1. USTC Mizar offloading status sync up.
-    - Discussed USTC hybrid environment(physical + vm) issue USTC had.
+    - discussed USTC hybrid environment(physical + vm) issue USTC had.
       * FW suggest to use other branch with "eth0" fixes for now.
       * FW will try hybrid environment locally.
       * discussed other minor issues.
