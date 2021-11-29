@@ -8,6 +8,15 @@
 ***
 
 # Meeting Notes
+## 11/25/2021
+Canceled due to holiday.
+
+## 11/18/2021
+1. USTC Mizar offloading status sync up.
+    - last two week's progress walkthrough.
+    - following two week plan discussion.
+2. Follow up R&D idea discussion.
+
 ## 11/11/2021
 1. USTC Mizar offloading status sync up.
     - bpf_set_link_xdp_fd issue solved.
