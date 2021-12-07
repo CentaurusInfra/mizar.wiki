@@ -8,6 +8,13 @@
 ***
 
 # Meeting Notes
+## 12/02/2021
+1. USTC Mizar offloading status sync up.
+    - latest code check-up.  
+    - discussed current status and follow up plan.
+    - discussed potential test items.
+2. xdp/eBPF related R&D idea discussion.
+
 ## 11/25/2021
 Canceled due to holiday.
 
