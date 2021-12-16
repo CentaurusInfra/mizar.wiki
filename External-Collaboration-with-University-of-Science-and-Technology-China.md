@@ -8,6 +8,14 @@
 ***
 
 # Meeting Notes
+## 12/09/2021
+1. USTC Mizar offloading status sync up.
+    - current status check.
+    - offloading demo of existing code(with manual eBPF map changes).
+2. xDP/eBPF based Observability study update.
+3. INT study update.
+4. xDP/eBPF related R&D idea discussion.
+
 ## 12/02/2021
 1. USTC Mizar offloading status sync up.
     - latest code check-up.  
