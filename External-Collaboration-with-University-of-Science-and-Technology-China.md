@@ -6,8 +6,18 @@
 1. ** Performance comparison XDP vs DPDK **
 
 ***
-
 # Meeting Notes
+## 12/23/2021
+Canceled due to holiday.
+
+## 12/16/2021
+1. USTC Mizar offloading status sync up.
+    - discussed possible cross VPC communication support, decide to leave it for the upper layer.
+    - discussed potential data structure optimization.
+2. Next phase R&D idea discussion and sync up.
+    - FW suggested some related papers to study.
+    - Continue discussion next time.
+
 ## 12/09/2021
 1. USTC Mizar offloading status sync up.
     - current status check.
