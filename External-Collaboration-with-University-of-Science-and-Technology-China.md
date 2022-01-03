@@ -7,6 +7,13 @@
 
 ***
 # Meeting Notes
+## 12/30/2021
+1. USTC offloading status sync up.
+    - had initial tests of XDP offload mode vs generic mode for xdp1 function.
+    - had packet loss issue during test, isolated to be related to NIC hardware issue.
+    - continue with more perf tests, focusing on effect on table size, load and CPU cores. 
+2. Next phase R&D idea discussion and sync up.
+
 ## 12/23/2021
 Canceled due to holiday.
 
