@@ -7,6 +7,15 @@
 
 ***
 # Meeting Notes
+## 01/06/2022
+1. USTC offloading status sync up.
+    - demonstrated and discussed current test results.
+    - should USTC continue working on statistics as planned? 
+       * probably not given Nic in offload mode's capability is limited.
+    - project output discussion.
+    - misc issues.
+2. next phase R&D ideas and timeline discussion.
+
 ## 12/30/2021
 1. USTC offloading status sync up.
     - had initial tests of XDP offload mode vs generic mode for xdp1 function.
