@@ -7,6 +7,13 @@
 
 ***
 # Meeting Notes
+## 01/13/2022
+1. USTC offloading status sync up.
+    - discussed current benchmark test issues.
+      * xdp offload vs xdp generic in various tests have good results.
+      * xdpgeneric mode pkt processing rate is low, needs further investigation.
+      * need to try increase pkt generating rate.
+
 ## 01/06/2022
 1. USTC offloading status sync up.
     - demonstrated and discussed current test results.
