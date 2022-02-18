@@ -7,6 +7,17 @@
 
 ***
 # Meeting Notes
+## 02/17/2022
+1. USTC offloading status updates.
+    - Latest perf test setups and results discussion.
+    - FW suggested to set up IRQ affinity first in perf test to take advantages of multi cores;
+    - For issues in xdpgeneric mode test(low packet rate), had several suggestions and need to try pushing up the rate.
+2. Discussion about the deliverables of the collaboration work.
+     - Code to Mizar branch;
+     - Test scripts/results to perf repo;
+     - Discussed potential paper write up. 
+3. Discussed follow up R&D ideas.
+
 ## 01/13/2022
 1. USTC offloading status sync up.
     - discussed current benchmark test issues.
