@@ -7,6 +7,14 @@
 
 ***
 # Meeting Notes
+## 02/24/2022
+1. USTC offloading status updates.
+    - Not too much progress due to lab environment issue(hacked).
+2. Discussed bcc tools and Prometheus with eBPF
+     - will look more into use cases in AliCloud with eBPF/Prometheus and discuss next week.
+3. Discussed meeting frequency.
+     - will be bi-weekly after next week's meeting.
+
 ## 02/17/2022
 1. USTC offloading status updates.
     - Latest perf test setups and results discussion.
