@@ -21,7 +21,7 @@ Ad-hoc paper discussion session.
     - Cilium.
 3. Peng presented current study in eBPF and distributed DNN training.
 4. Qianyu discussed his study in various topics related to XDP/eBPF.
-    - several papers/talks are discussed, plan to deep dive more into following two papers;
+    - several papers/talks are discussed, plan to deep dive more into following two papers:
       * From XDP to Socket: Routing of packets beyond XDP with BPF;
       * Zero Downtime Release. 
 
