@@ -26,8 +26,8 @@ Ad-hoc paper discussion session.
       * Zero Downtime Release. 
 
 ## 03/31/2022
-1. Latest perf test results discussion;
-2. Xingfeng eBPF probe cost demo with revised test code;
+1. Latest perf test results discussion.
+2. Xingfeng eBPF probe cost demo with revised test code.
     - probing cost is minimal in demo;
 3. USTC had XDP/eBPF related survey study, agreed to have an extra ad-hoc meeting next week for detailed discussion.
 
