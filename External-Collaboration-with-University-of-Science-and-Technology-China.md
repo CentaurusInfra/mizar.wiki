@@ -7,11 +7,35 @@
 
 ***
 # Meeting Notes
+
+## 04/04/2022
+Ad-hoc paper discussion session.
+1. Xinfeng presented three eBPF probing related paper/open source: ViperProbe, eZTrust and SHOWAR.
+    - plan to deep dive more into ViperProbe and eZTrust;
+2. Feng studied several eBPF related services:
+    - eBPF iptables; 
+    - eBPF in ovs; 
+    - DDoS mitigation in Cloudflare;
+    - Katran in FB;
+    - eBPF based observability in Netflix;
+    - Cilium.
+3. Peng presented current study in eBPF and distributed DNN training.
+4. Qianyu discussed his study in various topics related to XDP/eBPF.
+    - several papers/talks are discussed, plan to deep dive more into following two papers;
+      * From XDP to Socket: Routing of packets beyond XDP with BPF;
+      * Zero Downtime Release. 
+
+## 03/31/2022
+1. Latest perf test results discussion;
+2. Xingfeng eBPF probe cost demo with revised test code;
+    - probing cost is minimal in demo;
+3. USTC had XDP/eBPF related survey study, agreed to have an extra ad-hoc meeting next week for detailed discussion.
+
 ## 03/17/2022
 1. Feng presented latest perf test progress.
      - suggested making results more presentable;
-     - suggested need more tests for transit_agent xdp cost; 
-2. Xinfeng ebPF probe cost experiment.
+     - suggested need more tests for transit_agent XDP cost; 
+2. Xinfeng eBPF probe cost experiment.
      - suggested doing it in a more accurate way;
 3. XDP/eBPF on probing study(Ali cloud) and idea discussion.
      -  discussed potential use case scenarios.
