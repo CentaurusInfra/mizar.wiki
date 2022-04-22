@@ -8,7 +8,6 @@
 ***
 # Meeting Notes
 ## 04/14/2022
-Ad-hoc paper discussion session.
 1. Latest offloading test result and paper status update.
 2. Detailed discussed of four papers:
     - ViperProbe;
