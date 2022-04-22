@@ -7,6 +7,16 @@
 
 ***
 # Meeting Notes
+## 04/14/2022
+Ad-hoc paper discussion session.
+1. Latest offloading test result and paper status update;
+2. Detailed discussed of four papers: 
+       - ViperProbe;
+       - eZTrust;
+       - From XDP to Socket: Routing of packets beyond XDP with BPF;
+       - Zero Downtime Release. 
+3. Propose to focus on XDP/eBPF based observability;
+4. Project scope and requirement to be discussed next week.
 
 ## 04/04/2022
 Ad-hoc paper discussion session.
