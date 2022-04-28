@@ -7,6 +7,11 @@
 
 ***
 # Meeting Notes
+## 04/21/2022
+1. Latest offloading perf test updates.
+2. FW explained relevant observability requirement in current project and potential innovation points for collaboration.
+   - seems need more discussion.
+
 ## 04/14/2022
 1. Latest offloading test result and paper status update.
 2. Detailed discussed of four papers:
