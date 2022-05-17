@@ -7,6 +7,14 @@
 
 ***
 # Meeting Notes
+## 05/12/2022
+1. Paper draft walk through and discussion.
+2. Generic technical discussion about cloud networking, potential pain points exploration.
+
+## 04/28/2022
+1. Latest test results update and discussion.
+2. Short follow up discussion about observability proposal presented last week.
+
 ## 04/21/2022
 1. Latest offloading perf test updates.
 2. FW explained relevant observability requirement in current project and potential innovation points for collaboration.
