@@ -7,6 +7,10 @@
 
 ***
 # Meeting Notes
+## 06/02/2022
+1. FW proposed Arion Health framework and had detailed discussion with USTC.
+2. USTC to follow up with related open source project survey and USTC P4 group sync up.
+
 ## 05/12/2022
 1. Paper draft walk through and discussion.
 2. Generic technical discussion about cloud networking, potential pain points exploration.
