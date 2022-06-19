@@ -21,7 +21,7 @@
 ## 06/09/2022
 1. USTC reported related open source project survey.
    - spotted various interesting ones, including netdata, foniod, beats and packet-agent.
-   - Wei suggested to look into pixie with some use case for deep diving.
+   - Wei suggested to look into pixie with some use cases for deep diving.
    - Liguang mentioned FW used netdata in Alcor project, could check for more first hand details.
 2. Qianyu presented revised Chinese version Arion health framework ppt.
 3. scheduled USTC P4 work sync up meeting next week.
