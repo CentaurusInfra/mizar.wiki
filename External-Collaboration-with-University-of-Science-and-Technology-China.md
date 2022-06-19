@@ -7,8 +7,27 @@
 
 ***
 # Meeting Notes
+
+## 06/16/2022
+1. USTC P4 group presented P4 intro and their experience in using P4 in their project
+   - very informative session.
+2. Qianyu (re)presented Arion health framework to bigger audience.
+   - discussion focus on innovation points.
+   - expect to have more feedback with more digests.
+3. Jin presented potential P4 project under Arion project.
+   - need more sync up with Arion team about what has been done and what could be the area to collaborate.
+   - need more narrow down to specific spot for innovation.
+
+## 06/09/2022
+1. USTC reported related open source project survey.
+   - spotted various interesting ones, including netdata, foniod, beats and packet-agent.
+   - Wei suggested to look into pixie with some use case for deep diving.
+   - Liguang mentioned FW used netdata in Alcor project, could check for more first hand details.
+2. Qianyu presented revised Chinese version Arion health framework ppt.
+3. scheduled USTC P4 work sync up meeting next week.
+
 ## 06/02/2022
-1. FW proposed Arion Health framework and had detailed discussion with USTC.
+1. Wei proposed Arion Health framework and had detailed discussion with USTC.
 2. USTC to follow up with related open source project survey and USTC P4 group sync up.
 
 ## 05/12/2022
