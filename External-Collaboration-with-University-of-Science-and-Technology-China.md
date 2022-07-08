@@ -7,6 +7,18 @@
 
 ***
 # Meeting Notes
+## 06/23/2022
+1. Qianyu updated recent study on paper and open source related eBPF observability.
+   - no high quality paper found;
+2. Yang Peng's recent study on related open source projects.
+   - netdata study.
+      * netdata uses tracepoints, kprobes and trampolines to collect data. 
+      * uprobes are currently not supported.
+3. Community discussion on project proposals.
+   - distributed eBPF based tracing on hypervisor?
+   - dpdk+eBPF, anything new?
+   - self-defined observability objective, dynamic task defining framework?
+   - industrial leading cloud monitoring framework study?
 
 ## 06/16/2022
 1. USTC P4 group presented P4 intro and their experience in using P4 in their project
