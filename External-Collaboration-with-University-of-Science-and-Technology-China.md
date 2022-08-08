@@ -7,6 +7,19 @@
 
 ***
 # Meeting Notes
+## 08/04/2022
+1. Flow table compression paper(https://ieeexplore.ieee.org/document/9063447) study.
+2. SpiderMon paper(https://www.usenix.org/conference/nsdi22/presentation/wang-weitao-spidermon) study.
+3. Mizar offload project Q&A.
+
+## 07/28/2022
+1. ElasticSketch(https://yangtonghome.github.io/uploads/SigcommElastic.pdf) paper study.
+2. Gandalf(https://www.usenix.org/system/files/nsdi20-paper-li.pdf) paper study.
+3. Community feedback in terms of eBPF based monitoring/observability.
+   - eBPF static monitoring toward dynamic monitoring capability
+   - eBPF monitoring current stage, scale;
+   - eBPF monitoring capability construct focus, roadmap, etc. 
+
 ## 06/23/2022
 1. Qianyu updated recent study on paper and open source related eBPF observability.
    - no high quality paper found;
