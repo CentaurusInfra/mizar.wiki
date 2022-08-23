@@ -7,6 +7,19 @@
 
 ***
 # Meeting Notes
+## 08/18/2022
+1. Dapper(https://dl.acm.org/doi/pdf/10.1145/3050220.3050228) study.
+2. USTC eBPF demo(process exit monitoring).
+3. Mizar offload PR status update.
+4. P4 switch study status discussion
+      - https://cn287zbjkb.feishu.cn/docx/doxcn9xOYboWWIo2pllYkEzpBxg.
+
+## 08/11/2022
+1. Trumpet(https://dl.acm.org/doi/pdf/10.1145/2934872.2934879) study.
+2. eBPF based observability exploring and plan update.
+3. FlexGate(https://dl.acm.org/doi/pdf/10.1145/3343180.3343182) study.
+4. Arion DP project introduction and discussion.
+
 ## 08/04/2022
 1. Flow table compression paper(https://ieeexplore.ieee.org/document/9063447) study.
 2. SpiderMon paper(https://www.usenix.org/conference/nsdi22/presentation/wang-weitao-spidermon) study.
