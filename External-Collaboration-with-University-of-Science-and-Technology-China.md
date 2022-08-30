@@ -7,6 +7,15 @@
 
 ***
 # Meeting Notes
+## 08/25/2022
+1. Mizar offloading PR update
+    - CI/CD related issue fixed.
+    - Request for using existing CLI instead of adding new CLI commands
+   - other minor change requests.
+2. USTC eBPF trial and demo.
+3. NetSeer(https://dl.acm.org/doi/abs/10.1145/3387514.3406214) paper study.
+4. T4P4S(https://ieeexplore.ieee.org/document/8850752) paper sharing.
+
 ## 08/18/2022
 1. Dapper(https://dl.acm.org/doi/pdf/10.1145/3050220.3050228) study.
 2. USTC eBPF demo(process exit monitoring).
