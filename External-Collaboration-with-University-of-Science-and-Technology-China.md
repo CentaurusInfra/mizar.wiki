@@ -7,6 +7,13 @@
 
 ***
 # Meeting Notes
+## 09/01/2022
+1. Mizar offloading PR update.
+2. USTC eBPF use case update
+   - 3 way handshake TCP delay close to demo
+   - discussed other use case scenario  
+3. Expect to have XRP(OSDI'22) paper sharing session in two weeks.
+
 ## 08/25/2022
 1. Mizar offloading PR update
     - CI/CD related issue fixed.
