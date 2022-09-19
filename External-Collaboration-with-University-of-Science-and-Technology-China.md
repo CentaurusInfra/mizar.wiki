@@ -7,6 +7,30 @@
 
 ***
 # Meeting Notes
+## 09/15/2022
+1. USTC eBPF monitor use case update
+   - 3 way handshake TCP delay demo
+2. Bpftrace explore update
+   - Chunyu had discussion with bpftrace developer/community, confirmed its limitation in user space communication(https://github.com/iovisor/bpftrace/discussions/2354)
+3. XRP(https://www.usenix.org/conference/osdi22/presentation/zhong) study
+4. P4 related update and discussion(Jin) 
+   - https://cn287zbjkb.feishu.cn/docx/doxcnfxhK8ITUjcrQlX8E7LocCe
+5. Mizar PR updated.
+
+## 09/08/2022
+1. Mizar offloading PR discussion(Peng)
+   - clear about what needs to be changed after discussion.
+2. Bpftrace demo and discussion(Chunyu)
+   - suspect its limitation in doing more customized work
+   - will study more
+3. eBPF monitor use case demo - tcp connection delay detection(Sunzong)
+4. connection tracking discussion
+5. P4/eBPF related update
+  - P4C eBPF back-end accepts only P4_16(PSA) written code
+  - Need better understanding of the gap between PSA and PISA
+6. Paper(https://ieeexplore.ieee.org/document/9522193) study
+7. Future action list discussion.
+
 ## 09/01/2022
 1. Mizar offloading PR update.
 2. USTC eBPF use case update
