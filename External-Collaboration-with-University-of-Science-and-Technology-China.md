@@ -7,6 +7,15 @@
 
 ***
 # Meeting Notes
+## 09/29/2022
+1. Fang Jin P4 study ppt sharing
+2. Deep dive eBPF ring buffer mechanism(https://nakryiko.com/posts/bpf-ringbuf/)
+3. eBPF monitoring demo discussion
+
+## 09/22/2022
+1. Info sharing of Intel P4 China Hackathon 2022 USTC team attended.
+2. Discussed about P4 compiler, P4 to eBPF limitation, etc.
+
 ## 09/15/2022
 1. USTC eBPF monitor use case update
    - 3 way handshake TCP delay demo
