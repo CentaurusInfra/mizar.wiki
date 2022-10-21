@@ -7,6 +7,17 @@
 
 ***
 # Meeting Notes
+## 10/13/2022
+1. P4 group status update
+   - need more study on use case scenarios
+2. Mizar PR update
+   - offloading function path walk through;
+   - Netronome offloading XDP/eBPF coding limitation discussion
+   - PR approved(https://github.com/CentaurusInfra/mizar/pull/658)
+3. eBPF monitoring use case discussion 
+   - tcp three-way handshake packet loss/delay scenario analysis
+   - more suitable for container/host scenario.
+
 ## 09/29/2022
 1. Fang Jin P4 study ppt sharing
 2. Deep dive eBPF ring buffer mechanism(https://nakryiko.com/posts/bpf-ringbuf/)
