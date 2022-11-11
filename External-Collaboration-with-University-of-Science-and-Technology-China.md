@@ -7,6 +7,35 @@
 
 ***
 # Meeting Notes
+
+## 11/10/2022
+1. eBPF monitoring
+   - routine status update
+   - serverless discussion
+2. P4 group
+   - routine status update
+   - potential use case discussion
+
+## 11/3/2022
+1. P4 group
+   - routine status update
+2. eBPF monitoring
+   - routine status update
+
+## 10/27/2022
+1. eBPF monitoring
+   - tech deep dive
+   - routine status update
+2. P4 group
+   - routine status update
+
+## 10/20/2022
+1. eBPF monitoring
+   - routine status update
+     * eBPF map access tech deep dive
+2. P4 group
+   - routine status update
+
 ## 10/13/2022
 1. P4 group status update
    - need more study on use case scenarios
